@@ -1,0 +1,18 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Tb28,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p><strong>В период с 12 по 14 октября 2023 года делегация Агентства РК по регулированию и развитию финансового рынка (АРРФР) во главе с председателем Мадиной Абылкасымовой приняла участие в ежегодных встречах Международного валютного фонда и Всемирного банка. Об этом сообщила пресс-служба регулятора.</strong></p>
+<p>В рамках мероприятия проведены встречи с руководством и сотрудниками Международного валютного фонда (МВФ), Всемирного банка, Международной финансовой корпорации (IFC), рейтинговых агентств S&amp;P, Fitch и Moody&rsquo;s.</p>
+<p>&laquo;В ходе встреч с МВФ и Всемирным банком обсуждены итоги Программы оценки финансового сектора (FSAP) по обеспечению стабильности и развитию финансового сектора. Кроме того, были обсуждены меры агентства по реализации рекомендаций Программы FSAP, в том числе разрабатываемый агентством законопроект по урегулированию неплатежеспособных банков, а также реализуемые агентством меры по усилению консолидированного надзора, ужесточению сделок со связанными сторонами и приведению пруденциальных нормативов в соответствие с Базельскими стандартами&raquo;, - сообщается в релизе АРРФР.</p>
+<p>Также принято участие в запуске новой инициативы по финансированию женщин-предпринимателей &laquo;Women Entrepreneurs Finance Initiative/We-FI Code&raquo; Европейского банка реконструкции и развития (ЕБРР). Данный пилотный проект предусматривает поддержку женщин-предпринимательниц, увеличивая доступ к финансовым продуктам и услугам для развития их бизнеса. Казахстан стал одной из 13 пилотных стран-участниц инициативы We-Fi Code.</p>
+<p>Источник: Prodengi.kz</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Статьи"}]]}],null,["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Мадина Абылкасымова встретилась с представителями ВБ и МВФ"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"17 октября 2023 г."}],["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

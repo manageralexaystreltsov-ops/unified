@@ -1,0 +1,24 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Tc84,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Правлением Агентства по регулированию и развитию финансового рынка 20 апреля 2026 года принято постановление № 81 <strong>&laquo;Об утверждении минимальных требований по обеспечению информационной безопасности на финансовом рынке&raquo;.</strong></p>
+<p>В настоящее время требования по обеспечению информационной безопасности установлены отдельно для различных категорий финансовых организаций, включая банки, страховые организации, субъекты рынка ценных бумаг и кредитные бюро.</p>
+<p>Постановление направлено на формирование <strong>единых подходов к обеспечению информационной безопасности на финансовом рынке и вводит единый обязательный стандарт для всех субъектов финансового рынка</strong> независимо от наличия ранее введённых отраслевых требований.</p>
+<p>Документ определяет порядок формирования политики информационной безопасности, требования к обучению работников, контролю доступа третьих лиц, обеспечению физической безопасности телекоммуникационной инфраструктуры, кибербезопасности, функционированию периметра защиты, шифрованию внешних соединений, а также ведению и хранению аудиторского следа и резервному копированию.</p>
+<p>Кроме того, установлены требования к идентификации и аутентификации пользователей и клиентов, включая применение биометрической проверки личности.</p>
+<p>С полным текстом Постановления возможно ознакомиться на официальном интернет-ресурсе <a href="https://www.gov.kz/memleket/entities/ardfm/documents/details/1002115?lang=ru">Агентства</a>.</p>
+<p>Постановлением устанавливаются минимальные организационные и технические требования к обеспечению информационной безопасности финансовых организаций.</p>
+<p>&nbsp;</p>
+<p><strong>Управление внешних коммуникаций</strong></p>
+<p><strong>+7 (727) 237 1089</strong></p>
+<p><a href="mailto:press@finreg.kz"><strong>press@finreg.kz</strong></a></p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],["$","img",null,{"src":"/ardfm/uploads/2025/12/29/c4d1f0a2bc26d54f9a963009d8e1111f_original.150386.jpg","alt":"","className":"w-full max-h-96 object-cover rounded-xl mb-6","loading":"lazy"}],["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Об утверждении минимальных требований по обеспечению информационной безопасности на финансовом рынке"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"24 апреля 2026 г."}],"$undefined",["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

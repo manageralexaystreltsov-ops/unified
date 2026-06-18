@@ -1,0 +1,21 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Tf87,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Во исполнение поручения Главы государства в рамках Послания народу Казахстана от 1 сентября 2021 года &laquo;Единство народа и системные реформы &ndash; прочная основа процветания страны&raquo;, Национальному банку РК и Агентству РК по регулированию и развитию финансового рынка было поручено подготовить пакет решений по вопросу расширения потенциала микрофинансовых организаций для кредитования микро и малого бизнеса, особенно на селе.</p>
+<p>В этой связи, Агентством Республики Казахстан по регулированию и развитию финансового рынка (далее &ndash; Агентство) проведена встреча с представителями Ассоциации финансистов Казахстана, Ассоциации микрофинансовых организаций Казахстана, Ассоциации кредитных товариществ агропромышленного комплекса, а также микрофинансовых организаций и кредитных товариществ.</p>
+<p>Участники встречи обсудили предложения о дальнейшем развитии &nbsp;микрофинансового &nbsp;рынка &nbsp;и &nbsp;кредитных товариществ, имеющиеся регуляторные барьеры и иные законодательные ограничения, сдерживающие вовлечение субъектов рынка в финансирование микро и малого бизнеса.</p>
+<p>На встрече были рассмотрены подходы по созданию апексной организации для обеспечения стабильной базы фондирования микрофинансовых организаций и кредитных товариществ. Особое внимание участников встречи было уделено запуску механизма и созданию условий для трансформации крупных микрофинансовых организаций в банки второго уровня для доступности широкого спектра финансовых услуг в регионах страны и сельской местности.</p>
+<p>Участникам встречи было сообщено о планах Агентства по введению пропорционального регулирования деятельности субъектов микрофинансирования путем дифференцирования требований в зависимости от типа микрофинансовой организации с целью исключения регуляторного арбитража.</p>
+<p>Дальнейшая работа по выработке согласованных решений для реализации комплекса системных мер, предложенных участниками встречи, будет продолжена в рамках специально действующей рабочей группы с привлечением заинтересованных государственных органов.</p>
+<p><strong>Пресс-служба +7 (727) 237 1090</strong></p>
+<p><a href="mailto:press@finreg.kz"><strong>press@finreg.kz</strong></a></p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],"$undefined",["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"О дальнейшем развитии рынка микрофинансирования"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"27 октября 2021 г."}],null,["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

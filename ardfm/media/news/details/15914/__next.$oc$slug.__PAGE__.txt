@@ -1,0 +1,20 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Tac7,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Агентством разработан проект постановления Правления Агентства &laquo;О внесении изменений и дополнения в постановление Правления Агентства Республики Казахстан по регулированию и развитию финансового рынка от 31 июля 2024 года № 47 &laquo;Об утверждении Условий и Правил выдачи разрешения на право осуществления деятельности оператора электронной торговой площадки по продаже банковских и микрофинансовых активов&raquo;, направленный на приведение подзаконного нормативного правового акта в соответствие с законодательством Республики Казахстан, регулирующим предоставление государственных услуг, в том числе с требованиями Закона Республики Казахстан &laquo;О государственных услугах&raquo;.</p>
+<p>Проект постановления разработан в связи с включением процедуры выдачи разрешения на осуществление деятельности оператора электронной торговой площадки по продаже банковских и микрофинансовых услуг в Реестр государственных услуг.</p>
+<p>В рамках проекта нормы подзаконного акта приведены в соответствие с действующим законодательством, регулирующим порядок предоставления государственной услуги, а также внесены необходимые редакционные и технические корректировки.</p>
+<p>С полным текстом проекта постановления можно ознакомиться на интернет-портале &laquo;Открытые НПА&raquo; и на официальном <a href="https://www.gov.kz/memleket/entities/ardfm/documents/details/947955?lang=ru&amp;ysclid=mk5g5jyn8f172453167.">интернет-ресурсе Агентства</a>.</p>
+<p>&nbsp;</p>
+<p><strong>Управление внешних коммуникаций</strong></p>
+<p><a href="mailto:press@finreg.kz">press@finreg.kz</a></p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],["$","img",null,{"src":"/ardfm/uploads/2026/1/9/c64a5a8edede4c10e0504b2dadb26ffe_original.4096713.jpg","alt":"","className":"w-full max-h-96 object-cover rounded-xl mb-6","loading":"lazy"}],["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"О порядке выдачи разрешения на осуществление деятельности оператора электронной торговой площадки"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"9 января 2026 г."}],"$undefined",["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

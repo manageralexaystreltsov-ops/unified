@@ -1,0 +1,19 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:T91b,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Агентством по регулированию и развитию финансового рынка разработан проект постановления Правления Агентства&nbsp;<strong>&laquo;Об утверждении Правил продления сроков исполнения письменного предписания, примененного к кредитному бюро, коллекторскому агентству либо плана мероприятий по устранению выявленных нарушений и (или) причин, а также условий, способствовавших их совершению, в случае отсутствия возможности устранения нарушения в сроки, установленные в плане мероприятий либо письменном предписании, по причинам, не зависящим от кредитного бюро, коллекторского агентства&raquo;</strong>.</p>
+<p>Проект постановления устанавливает порядок продления Агентством сроков исполнения кредитным бюро и коллекторским агентством:</p>
+<p>- письменного предписания, примененного к кредитному бюро, коллекторскому агентству;</p>
+<p><em>&nbsp;либо</em></p>
+<p>- плана мероприятий по устранению выявленных нарушений и (или) причин, а также условий, способствовавших их совершению, в случае невозможности их исполнения в установленные сроки по причинам, не зависящим от них.</p>
+<p>С текстом проекта постановления можно ознакомиться на интернет-портале &laquo;Открытые НПА&raquo; и на официальном <a href="https://www.gov.kz/memleket/entities/ardfm/documents/details/956748?lang=ru">интернет-ресурсе Агентства.</a></p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],["$","img",null,{"src":"/ardfm/uploads/2026/1/21/eb6f2ec0cf5ce4311d9c98d3ffbd24ee_original.78015.jpg","alt":"","className":"w-full max-h-96 object-cover rounded-xl mb-6","loading":"lazy"}],["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"О правилах продления сроков исполнения письменного предписания"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"21 января 2026 г."}],"$undefined",["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

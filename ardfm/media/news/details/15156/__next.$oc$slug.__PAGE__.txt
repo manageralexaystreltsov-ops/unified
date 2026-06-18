@@ -1,0 +1,26 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:T6dd,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>4 декабря 2025 года с 15 часов 00 минут до 16 часов 30 минут KPMG при поддержке Агентства по регулированию и развитию финансового рынка и Ассоциации финансистов Казахстана проведут семинар в онлайн формате.</p>
+<p>Тема семинара - <strong>&laquo;Оценка финансируемых выбросов (Scope 3 Категория 15) и Методологии PCAF для финансового сектора Республики Казахстан&raquo;.</strong></p>
+<p>Структура семинара:</p>
+<ul>
+<li>роль финансируемых выбросов в финансовой системе;</li>
+<li>Scope 3 Категория 15: значение для разных типов финансовых организаций;</li>
+<li>Международная методология PCAF;</li>
+<li>Практические аспекты для банков и других финансовых организаций;</li>
+<li>Использование оценки финансируемых выбросов банками при анализе клиентов и портфелей;</li>
+<li>Рекомендации и дальнейшие шаги.</li>
+</ul>
+<p>&nbsp;</p>
+<p>Для участия в семинаре необходимо пройти регистрацию по следующей <a href="https://forms.office.com/pages/responsepage.aspx?id=uyT_3okgAESMjvceaAN4slt1pEtJSdJLiBg30lqVBltUMjQyODBNRVlEVTZMUFBGUE5EQUtFTkVRUyQlQCNjPTEu&amp;route=shorturl">ссылке</a>.</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],["$","img",null,{"src":"/ardfm/uploads/2024/8/15/afb196e843ba96618d7edc8c5b2cbf2a_original.131595.jpg","alt":"","className":"w-full max-h-96 object-cover rounded-xl mb-6","loading":"lazy"}],["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"«Оценка финансируемых выбросов (Scope 3 Категория 15) и Методологии PCAF для финансового сектора Республики Казахстан»"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"2 декабря 2025 г."}],"$undefined",["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

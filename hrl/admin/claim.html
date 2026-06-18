@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Админ — Исковое заявление</title>
+<link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body data-doc-type="claim">
+<div class="wrap">
+  <p class="nav-back">
+    <a href="../index.html" class="btn alt">← Все документы</a>
+  </p>
+  <div class="header">
+    <div class="logo">Исковое заявление</div>
+    <div class="logo-sub">Только поля иска. Клиент подписывает биометрией на отдельной странице.</div>
+  </div>
+
+  <div class="card">
+    <h3>Данные иска</h3>
+    <div class="grid">
+      <div class="span-2"><label for="fio">ФИО истца *</label><input id="fio" type="text"></div>
+      <div><label for="birthYear">Год рождения *</label><input id="birthYear" type="text" placeholder="1950"></div>
+      <div><label for="courtName">Наименование суда *</label><input id="courtName" type="text" placeholder="__________________________"></div>
+      <div><label for="plaintiffName">Истец (наименование) *</label><input id="plaintiffName" type="text"></div>
+      <div class="span-2"><label for="plaintiffAddress">Адрес истца *</label><input id="plaintiffAddress" type="text"></div>
+      <div><label for="plaintiffPhone">Телефон истца</label><input id="plaintiffPhone" type="text"></div>
+      <div><label for="defendantName">Ответчик *</label><input id="defendantName" type="text"></div>
+      <div><label for="claimAmount">Сумма иска (₸, число)</label><input id="claimAmount" type="text" inputmode="decimal" class="money-input" placeholder="например 250 000 000"></div>
+      <div><label for="claimAmountText">Сумма иска (текст) *</label><input id="claimAmountText" type="text" placeholder="1 500 000 (один миллион...)"></div>
+    </div>
+    <button class="btn alt" id="previewBtn" type="button">Предпросмотр</button>
+    <div class="preview" id="preview" style="margin-top:14px"></div>
+  </div>
+
+  <div class="card">
+    <h3>Ссылка на подпись для клиента</h3>
+    <p class="muted">Клиент откроет страницу подписи и подтвердит биометрией. В мессенджер — короткую ссылку; если не открывается — полную.</p>
+    <button class="btn" id="generateBtn" type="button">Сформировать ссылку на подпись</button>
+    <div class="short-box client-link-box" id="shortBox">
+      <p class="link-kind">Короткая ссылка</p>
+      <p class="muted link-hint" id="shortHint">Для WhatsApp и SMS — при настроенном ключе GitHub.</p>
+      <div id="shortUrl" class="link-url"></div>
+      <button class="btn" id="copyShortBtn" type="button">Копировать короткую</button>
+      <p class="link-kind link-kind--spaced">Полная ссылка</p>
+      <p class="muted link-hint">Без is.gd и tinyurl — работает в Казахстане.</p>
+      <div id="longUrl" class="link-url link-url--long"></div>
+      <button class="btn alt" id="copyLongBtn" type="button">Копировать полную</button>
+    </div>
+    <div class="status" id="formStatus"></div>
+  </div>
+
+
+  <div class="card">
+    <h3>Реестр</h3>
+    <p class="muted">Всего: <strong id="totalCount">0</strong></p>
+    <button class="btn alt" id="syncBtn" type="button">Синхронизировать</button>
+    <div class="status" id="listStatus"></div>
+    <p id="emptyMsg" class="muted">Пока нет записей.</p>
+    <table id="registryTable" style="display:none">
+      <thead><tr><th>#</th><th>Документ</th><th>ФИО</th><th>Создан</th><th>Подписан</th><th>Статус</th><th></th></tr></thead>
+      <tbody id="registryBody"></tbody>
+    </table>
+  </div>
+</div>
+<script src="../assets/secure-store.js?v=amounts-fix-1"></script>
+<script src="../assets/templates.js?v=amounts-fix-1"></script>
+<script src="../assets/app.js?v=amounts-fix-1"></script>
+<script src="../assets/admin-page.js?v=amounts-fix-1"></script>
+</body>
+</html>

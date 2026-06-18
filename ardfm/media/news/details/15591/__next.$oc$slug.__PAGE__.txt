@@ -1,0 +1,18 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:T967,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Агентство Республики Казахстан по регулированию и развитию финансового рынка сообщает о принятии Правлением Агентства постановления №79 от 23 декабря 2025 года&nbsp;<strong>&laquo;</strong><strong>О введении особого режима регулирования деятельности на рынке ценных бумаг</strong><strong>&raquo;.</strong></p>
+<p>Постановление предусматривает введение особого режима регулирования для включения спотовых ETF (Exchange Traded Funds) на базе цифрового актива в официальный список ценных бумаг АО &laquo;Казахстанская фондовая биржа&raquo;.</p>
+<p>Постановление принято в соответствии со статьей 13-3 Закона Республики Казахстан от 4 июля 2003 года N 474-II &laquo;О государственном регулировании, контроле и надзоре финансового рынка и финансовых организаций&raquo; в целях внедрения новых услуг и развития финансового рынка для повышения степени удовлетворенности и соответствия интересам потребителей, субъектов предпринимательства и государства.</p>
+<p>Основными целевыми инвесторами в рамках особого режима регулирования будут профессиональные участники рынка ценных бумаг, институциональные инвесторы (банки и банковские конгломераты, инвестиционные фонды и т.д.) и квалифицированные частные инвесторы.</p>
+<p>С полным текстом документа можно ознакомиться на <a href="https://www.gov.kz/memleket/entities/ardfm/documents/details/943071?lang=ru">интернет-ресурсе Агентства</a>.</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],["$","img",null,{"src":"/ardfm/uploads/2025/12/29/c4d1f0a2bc26d54f9a963009d8e1111f_original.150386.jpg","alt":"","className":"w-full max-h-96 object-cover rounded-xl mb-6","loading":"lazy"}],["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"О введении особого режима регулирования деятельности на рынке ценных бумаг"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"29 декабря 2025 г."}],"$undefined",["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

@@ -1,0 +1,23 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Tde9,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Одновременно будет разработан проект нового закона о рынке ценных бумаг.</p>
+<h2>Что произошло</h2>
+<p>Агентство по регулированию и развитию финансового рынка (АРРФР), Национальный банк Казахстана и Европейский банк реконструкции (ЕБРР) и развития подписали меморандум о взаимопонимании и сотрудничестве в части разработки программы развития фондового рынка РК до 2030 года и совершенствовании законодательной базы в данной сфере,&nbsp;<a href="https://www.gov.kz/memleket/entities/ardfm/press/news/details/1182506?lang=ru">сообщает</a>&nbsp;управление внешних коммуникаций АРРФР<strong>.&nbsp;</strong></p>
+<h2>Детали</h2>
+<p>Меморандум создает основу для реализации проекта технической помощи ЕБРР по подготовке системных реформ рынка капитала. Планируется проведение комплексной оценки текущего состояния рынка ценных бумаг Казахстана, в том числе анализ структуры инвесторской базы, активности эмитентов, функционирования рыночной инфраструктуры, а также действующей нормативно-правовой и надзорной среды.</p>
+<p>Результатом проекта станет подготовка программы развития фондового рынка Республики Казахстан до 2030 года, включая комплекс мер по развитию инфраструктуры рынка, совершенствованию регулирования и внедрению новых финансовых инструментов. Одновременно будет разработан проект нового закона о рынке ценных бумаг с учётом лучших международных стандартов и практик ведущих финансовых юрисдикций.</p>
+<h2>Что ещё</h2>
+<p>Подписание состоялось по итогам встречи главы АРРФР Мадины Абылкасымовой с первым вице-президентом ЕБРР Грегом Гайеттом. В ходе встречи обсуждалась текущая ситуация на финансовом рынке Казахстана, в том числе итоги развития банковского сектора за 2025 год, а также ключевые приоритеты и направления развития на текущий год. Стороны также обсудили текущее взаимодействие и ключевые направления дальнейшего сотрудничества, в том числе получение технической помощи от ЕБРР в целях реформирования рынка капитала.</p>
+<p>&nbsp;</p>
+<p>Источник. Bes.media</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Статьи"}]]}],null,["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Казахстан и ЕБРР подготовят программу развития фондового рынка до 2030 года"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"18 марта 2026 г."}],["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

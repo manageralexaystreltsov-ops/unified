@@ -1,0 +1,21 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:T9cc,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<div class="text">
+<p>В рамках ежегодных встреч Международного валютного фонда и Группы Всемирного Банка 25 октября 2024 года в г. Вашингтоне состоялась встреча Председателя Агентства по регулированию и развитию финансового рынка Мадины Абылкасымовой со Старшим заместителем контролера по надзору за крупными банками Управления контролера денежного обращения США (Office of the Comptroller of the Currency, OCC) Грегом Коулманом,&nbsp;передает&nbsp;<a href="https://dknews.kz/" target="_blank" rel="noopener">DKnews.kz</a>.</p>
+<p>В ходе переговоров были обсуждены вопросы установления двухстороннего сотрудничества по надзору за банками и банковскими группами, осуществляющими деятельность на финансовых рынках США и Казахстана.</p>
+<p>По результатам встречи стороны подписали<span>&nbsp;</span><strong>Меморандум о взаимопонимании<span>&nbsp;</span></strong>между Агентством и OCC в целях обеспечения эффективного трансграничного надзора за банками в соответствии со стандартами Базельского комитета.</p>
+<p>В рамках Меморандума будет обеспечен регулярный обмен информацией о соблюдении банками и банковским группами законодательных актов по банковской деятельности, пруденциальных нормативов и других регуляторных требований. Это позволит регуляторам двух стран проводить комплексную оценку финансового положения и рисков финансовых институтов и их аффилированных зарубежных структур.</p>
+</div>
+<p>&nbsp;</p>
+<p>Источник: DKnews.kz</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Статьи"}]]}],null,["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Новый этап в банковском сотрудничестве Казахстана и США"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"1 ноября 2024 г."}],["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

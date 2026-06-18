@@ -1,0 +1,22 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Tbdd,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Агентством по регулированию и развитию финансового рынка разработан проект постановления Правления Агентства <strong>&laquo;О внесении изменений и дополнения в постановление Правления Национального Банка Республики Казахстан от 12 ноября 2019 года № 188 &laquo;Об утверждении Правил формирования системы управления рисками и внутреннего контроля для банков второго уровня, филиалов банков-нерезидентов Республики Казахстан&raquo;</strong>.</p>
+<p>Проект разработан в целях совершенствования нормативной правовой базы по вопросам регулирования банковской деятельности <br />и направлен <strong>на ограничение темпов роста потребительского кредитования и предотвращение чрезмерной долговой нагрузки граждан</strong>.</p>
+<p>Проектом предусматривается <strong>снижение коэффициента долговой нагрузки (КДН) с 0,5 до 0,25 для заемщиков с просрочкой свыше 90 дней</strong> за последние 12 месяцев, что позволит ограничить возможность этих заемщиков брать чрезмерные обязательства и снизить вероятность повторного дефолта.</p>
+<p>Кроме того, вводится ограничение на выдачу беззалоговых потребительских займов при наличии одного из следующих условий:</p>
+<p>- при просрочке по банковским займам свыше 30 календарных дней и (или) по микрокредитам свыше 1 дня,</p>
+<p>- при наличии полностью прощенной с 1 июля 2025 года задолженности по основному долгу и (или) вознаграждению за последние 36 месяцев,</p>
+<p>- за последние 12 месяцев была проведена реструктуризация, <br />не способствовавшая надлежащему исполнению заемщиком своих обязательств.</p>
+<p>С полным текстом документа можно ознакомиться на <a href="https://www.gov.kz/memleket/entities/ardfm/documents/details/895992?lang=ru">интернет-ресурсе Агентства</a>.</p>
+<p>&nbsp;</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],["$","img",null,{"src":"/ardfm/uploads/2025/9/25/71f287a92c60fc536613768bc11a8a81_original.5099481.jpg","alt":"","className":"w-full max-h-96 object-cover rounded-xl mb-6","loading":"lazy"}],["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"О мерах по ограничению темпов роста потребительского кредитования"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"25 сентября 2025 г."}],"$undefined",["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

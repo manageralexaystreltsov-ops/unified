@@ -1,0 +1,25 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Tbde,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Правлением Агентства по регулированию и развитию финансового рынка принято Совместное постановление Правления Агентства №&nbsp;87 и Правления Национального Банка №&nbsp;50 <strong>&laquo;Об утверждении Правил совершения банком с универсальной банковской лицензией, исламским банком, филиалом банка &ndash; нерезидента Республики Казахстан и филиалом исламского банка &ndash; нерезидента Республики Казахстан сделок с цифровыми финансовыми активами&raquo;. </strong></p>
+<p>Документ&nbsp;разработан в реализацию Закона РК &laquo;О банках и банковской деятельности в Республике Казахстан&raquo;.</p>
+<p>Совместным постановлением <strong>устанавливается порядок совершения банком с универсальной банковской лицензией и исламским банком сделок с цифровыми финансовыми активами (ЦФА)</strong>, а также определен перечень ЦФА, с которыми такие банки вправе совершать сделки, требования к указанным ЦФА и порядок совершения сделок с собственными ЦФА.</p>
+<p>В частности, указанный <strong>перечень ЦФА</strong> включает:</p>
+<p>- ЦФА, базовым активом которых выступают деньги (стейблкоины);</p>
+<p>- ЦФА, обеспеченные долговыми эмиссионными ценными бумагами, включая исламские ценные бумаги;</p>
+<p>- финансовые инструменты, выпускаемые в цифровой форме.</p>
+<p>Совместное постановление предусматривает, что сделки с ЦФА осуществляются исключительно <strong>на цифровых платформах операторов платформ</strong> <strong>ЦФА</strong> и (или) операторов торговых платформ цифровых активов.</p>
+<p>С полным текстом документа можно ознакомиться <a href="https://www.gov.kz/memleket/entities/ardfm/documents/details/1008429?lang=ru">на сайте Агентства.</a></p>
+<p>&nbsp;</p>
+<p><strong>Управление внешних коммуникаций</strong></p>
+<p><a href="mailto:press@finreg.kz"><strong>press@finreg.kz</strong></a></p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],["$","img",null,{"src":"/ardfm/uploads/2025/10/8/86e8caa3c4cf52cddf8953304f3a9c7c_original.4113520.jpg","alt":"","className":"w-full max-h-96 object-cover rounded-xl mb-6","loading":"lazy"}],["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Об утверждении Правил совершения банком с универсальной банковской лицензией и исламским банком сделок с ЦФА"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"6 мая 2026 г."}],"$undefined",["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

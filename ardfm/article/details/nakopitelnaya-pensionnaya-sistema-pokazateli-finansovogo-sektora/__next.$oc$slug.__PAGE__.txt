@@ -1,0 +1,39 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+9:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+a:"$Sreact.suspense"
+4:Te16,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=_2844&amp;created_date=2026-01-13%20-%202026-12-31&amp;lang=ru">2026 год</a></p>
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=_2844&amp;created_date=2025-01-01%20-%202026-01-12&amp;lang=ru">2025 год</a></p>
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=_2844&amp;created_date=2024-01-01%20-%202024-12-31&amp;lang=ru">2024 год</a></p>
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=_2844&amp;created_date=2023-01-01%20-%202023-12-31&amp;lang=ru">2023 год</a></p>
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=2844&amp;created_date=2022-01-01%20-%202022-12-31&amp;lang=ru">2022 год</a></p>
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=2844&amp;created_date=2021-01-01%20-%202021-12-31&amp;lang=ru">2021 год</a></p>
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=2844&amp;created_date=2020-01-01%20-%202020-12-31&amp;lang=ru">2020 год</a></p>
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=2844&amp;created_date=2019-01-01%20-%202019-12-31&amp;lang=ru">2019 год</a></p>
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=2844&amp;created_date=2018-01-01%20-%202018-12-31&amp;lang=ru">2018 год</a></p>
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=2844&amp;created_date=2017-01-01%20-%202017-12-31&amp;lang=ru">2017 год</a></p>
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=2844&amp;created_date=2016-01-01%20-%202016-12-31&amp;lang=ru">2016 год</a></p>
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=2844&amp;created_date=2015-01-01%20-%202015-12-31&amp;lang=ru">2015 год</a></p>
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=2844&amp;created_date=2014-01-01%20-%202014-12-31&amp;lang=ru">2014 год</a></p>
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=2844&amp;created_date=2013-01-01%20-%202013-12-31&amp;lang=ru">2013 год</a></p>
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=2844&amp;created_date=2012-01-01%20-%202012-12-31&amp;lang=ru">2012 год</a></p>
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=2844&amp;created_date=2011-01-01%20-%202011-12-31&amp;lang=ru">2011 год</a></p>
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=2844&amp;created_date=2010-01-01%20-%202010-12-31&amp;lang=ru">2010 год</a></p>
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=2844&amp;created_date=2009-01-01%20-%202009-12-31&amp;lang=ru">2009 год</a></p>
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=2844&amp;created_date=2008-01-01%20-%202008-12-31&amp;lang=ru">2008 год</a></p>
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=2844&amp;created_date=2007-01-01%20-%202007-12-31&amp;lang=ru">2007 год</a></p>
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=2844&amp;created_date=2006-01-01%20-%202006-12-31&amp;lang=ru">2006 год</a></p>
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=2844&amp;created_date=2005-01-01%20-%202005-12-31&amp;lang=ru">2005 год</a></p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Статьи"}]]}],null,["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Накопительная пенсионная система (Показатели финансового сектора)"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"23 декабря 2021 г."}],["$","$L3",null,{"html":"$4"}]]}],["$L5","$L6","$L7"],"$L8"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+5:["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}]
+6:["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}]
+7:["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]
+8:["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]
+b:null

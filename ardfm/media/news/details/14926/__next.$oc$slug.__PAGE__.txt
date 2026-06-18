@@ -1,0 +1,20 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Tace,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>В соответствии с приказом начальника управления региональных представителей Агентства по регулированию и развитию финансового рынка в городе Уральск от 17 ноября 2025 года №9 ТОО &laquo;Микрофинансовая организация &laquo;Batys Kapital&raquo; лишено лицензии на осуществление микрофинансовой деятельности.</p>
+<p>Основанием стало осуществление деятельности с систематическими нарушениями требований законов Республики Казахстан, а также нормативных правовых актов уполномоченного органа, Национального Банка.</p>
+<p>В соответствии с законом МФО обязано в течение 30 календарных дней со дня принятия Агентством решения о лишении лицензии провести процедуру перерегистрации путем исключения из своего наименования слов &laquo;микрофинансовая организация&raquo;, производных от них слов или аббревиатуры, предполагающих, что указанное юридическое лицо осуществляют деятельность по предоставлению микрокредитов, либо принять решение о реорганизации или ликвидации.</p>
+<p><strong>Лишение лицензии МФО не освобождает заемщиков от их обязанности исполнять своевременно и в полном объеме свои обязательства перед организацией.</strong></p>
+<p>Клиенты МФО, имеющие неисполненные обязательства по договорам о предоставлении микрокредита, несут ответственность за нарушение исполнения обязательства перед МФО в соответствии с условиями заключенных договоров о предоставлении микрокредита.</p>
+<p>&nbsp;</p>
+<p><strong>Контактная информация: +7 (725) 255-42-93, </strong><strong>вн.</strong><strong> 6150, +7 (725) 2554283, </strong><strong>вн.</strong><strong> 6152</strong></p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],["$","img",null,{"src":"/ardfm/uploads/2025/4/9/b68f1880a2aaf64dc6a5a11609cdcc75_original.3363041.jpeg","alt":"","className":"w-full max-h-96 object-cover rounded-xl mb-6","loading":"lazy"}],["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"О лишении лицензии ТОО Микрофинансовая организация «Batys Kapital»"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"18 ноября 2025 г."}],"$undefined",["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

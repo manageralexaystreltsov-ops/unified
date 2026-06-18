@@ -1,0 +1,38 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+9:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+a:"$Sreact.suspense"
+4:T15cf,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p align="justify">Агентство РК по регулированию и развитию финансового рынка продолжает мониторинг исполнения мер по поддержке населения и бизнеса.</p>
+<p align="justify">По состоянию на 2 июня 2020 г. банками второго уровня и иными кредитными организациями <strong>одобрение</strong> на приостановление выплат получили <strong>1&nbsp;883&nbsp;111 физлиц на сумму 265,8 млрд тенге, </strong>это составляет 34% от общего числа заемщиков-физических лиц, в том числе свыше 345 тыс. представителей социально-уязвимых слоев населения на сумму 42 млрд тенге.</p>
+<p align="justify">Также<strong> получили отсрочку 12&nbsp;411 субъектов малого и среднего предпринимательства </strong>на сумму <strong>164,6 млрд тенге </strong>или 41,6% от общего количества заемщиков &ndash; субъектов малого и среднего бизнеса.</p>
+<p align="justify">&nbsp;Остальные заявки находятся на рассмотрении, и в течение 10 рабочих дней по ним будут приняты соответствующие решения.</p>
+<p align="justify">Согласно данным, полученным от банков второго уровня, на 2 июня 2020 года субъектам малого и среднего бизнеса и индивидуальным предпринимателям выдано<strong> 1336 займов на сумму 187,8 млрд тенге. </strong></p>
+<p align="justify"><em><u>Для справки:</u></em></p>
+<p align="justify">По поручению Президента Республики Казахстан Токаева К.К. Национальным Банком Казахстана совместно с Агентством Республики Казахстан по регулированию и развитию финансового рынка разработана <strong>Программа льготного кредитования субъектов малого и среднего предпринимательства.</strong> Для реализации данной Программы выделено 600 млрд. тенге субъектам малого, среднего предпринимательства и индивидуальным предпринимателям через размещение обусловленных вкладов в банках второго уровня.</p>
+<p align="justify">Механизм поддержки бизнеса реализуется путем предоставления банками второго уровня льготных кредитов на пополнение оборотного капитала субъектам малого и среднего предпринимательства, индивидуальным предпринимателям, пострадавшим в результате введения чрезвычайного положения, сроком до 12 месяцев по ставке не более 8% годовых. Срок освоения средств банками второго уровня составляет 3 месяца.</p>
+<p align="justify">1) Денежные средства должны быть направлены на выдачу кредитов субъектам МСП.</p>
+<p align="justify">2) Лимит на одного заемщика:</p>
+<p align="justify">для юридических лиц &ndash; субъектов малого и среднего предпринимательства &ndash; не более 3 млрд тенге;</p>
+<p align="justify">для индивидуальных предпринимателей &ndash; не более 50 млн тенге.</p>
+<p align="justify">3) Кредит на пополнение оборотных средств перечисляется на банковский счет заемщика, и заемщик осуществляет платежи в оплату товаров, работ, услуг, налогов и других платежей в бюджет, заработной платы безналичным способом.</p>
+<p align="justify">&nbsp;</p>
+<p><i><strong>По вопросам защиты прав потребителей финансовых услуг</strong></i></p>
+<p><i><strong>обращайтесь на телефоны горячей линии:</strong></i></p>
+<p><i><strong>+7 (727) 2788 144 и +7 (727) 2788 122</strong></i></p>
+<p><i><strong>&nbsp;</strong></i></p>
+<p><i><strong>(время работы: понедельник-пятница с 9.00 до 18.30 часов,</strong></i></p>
+<p><i><strong>суббота &ndash; с 9.00 до 14.00, воскресенье &ndash; выходной)</strong></i></p>
+<p><i><strong>e-mail: </strong><a href="mailto:Fingramota@finreg.kz"><strong>Fingramota@finreg.kz</strong></a><strong>, </strong><a href="mailto:TAL@finreg.kz"><strong>TAL@finreg.kz</strong></a></i></p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],"$undefined",["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"ЦИФРА ДНЯ.  Около 2 млн заемщиков получили отсрочки по займам  и около 1,5 тыс займов прошли одобрение на получение кредита по программе льготного кредитования"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"5 июня 2020 г."}],null,["$","$L3",null,{"html":"$4"}]]}],["$L5","$L6","$L7"],"$L8"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+5:["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}]
+6:["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}]
+7:["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]
+8:["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]
+b:null

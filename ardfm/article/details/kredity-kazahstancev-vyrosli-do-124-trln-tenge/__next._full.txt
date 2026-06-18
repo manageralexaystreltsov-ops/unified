@@ -1,0 +1,73 @@
+1:"$Sreact.fragment"
+2:I[50612,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"ShellWrapper"]
+3:I[39756,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"default"]
+4:I[37457,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"default"]
+6:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+a:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"ViewportBoundary"]
+c:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"MetadataBoundary"]
+e:I[68027,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"default",1]
+:HL["/ardfm/_next/static/chunks/08sl599xq1uyq.css","style"]
+:HL["/ardfm/_next/static/chunks/0tahwjcvha7hj.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap","style"]
+0:{"P":null,"c":["","article","details","kredity-kazahstancev-vyrosli-do-124-trln-tenge",""],"q":"","i":false,"f":[[["",{"children":[["slug","article/details/kredity-kazahstancev-vyrosli-do-124-trln-tenge","oc",null],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/ardfm/_next/static/chunks/08sl599xq1uyq.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/ardfm/_next/static/chunks/0tahwjcvha7hj.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/ardfm/_next/static/chunks/155ql1nmosujs.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","className":"notranslate","children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","href":"/ardfm/favicon.ico","sizes":"any"}],["$","link",null,{"rel":"icon","href":"/ardfm/favicon.svg","type":"image/svg+xml"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap","rel":"stylesheet"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"PayGuard\",\"alternateName\":\"PayGuard.kz\",\"description\":\"Сервис проверки и безопасного сопровождения финансовых операций в Казахстане\",\"url\":\"https://payguard.kz\",\"address\":{\"@type\":\"PostalAddress\",\"addressCountry\":\"KZ\",\"addressLocality\":\"Алматы\",\"streetAddress\":\"ул. Жибек Жолы, 135\",\"postalCode\":\"050000\"},\"contactPoint\":{\"@type\":\"ContactPoint\",\"contactType\":\"customer support\",\"url\":\"https://t.me/payguard_support_bot\",\"availableLanguage\":[\"Russian\",\"Kazakh\",\"English\"]},\"knowsAbout\":[\"Проверка реквизитов\",\"Верификация получателей\",\"Безопасные переводы\",\"Проверка ИИН/БИН\",\"Финансовая безопасность\"]}"}}]]}],["$","body",null,{"children":["$","$L2",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":["$L5",[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true,"nonce":"$undefined"}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],{},null,false,null]},null,false,"$@9"]},null,false,null],["$","$1","h",{"children":[null,["$","$La",null,{"children":"$Lb"}],["$","div",null,{"hidden":true,"children":["$","$Lc",null,{"children":"$Ld"}]}],null]}],false]],"m":"$undefined","G":["$e",["$Lf","$L10"]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"ssBGOqYjLxjqrJE6LvdnV"}
+11:[]
+9:"$W11"
+d:["$","$7",null,{"name":"Next.Metadata","children":"$L12"}]
+f:["$","link","0",{"rel":"stylesheet","href":"/ardfm/_next/static/chunks/08sl599xq1uyq.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+10:["$","link","1",{"rel":"stylesheet","href":"/ardfm/_next/static/chunks/0tahwjcvha7hj.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+13:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+14:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+15:T1f5b,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<div>
+<h2 class="article__subtitle">С начала года показатель увеличился на 15,3%</h2>
+<p>Активы банковского сектора на 1 августа 2022 года составили 40,3 трлн&nbsp;тенге, увеличившись за июль текущего года на 2,8% или 1,1 трлн тенге. Рост с начала года &ndash; 7,2% или 2,7 трлн&nbsp;тенге. Рост активов произошел из-за увеличения вкладов клиентов на 4,8% или 1,3 трлн тенге и ссудного портфеля на 1,1% или 240 млрд тенге, сообщает корреспондент<span>&nbsp;</span><a href="https://kapital.kz/" rel="nofollow">центра деловой информации Kapital.kz</a><span>&nbsp;</span>со ссылкой на данные Агентства по регулированию и развитию финансового рынка.</p>
+</div>
+<div class="row">
+<p>Отметим, что на 1 августа 2022 года банковский сектор представлен 22 банками второго уровня, из которых 12 банков с иностранным участием, в том числе 10 дочерних банков.</p>
+</div>
+<div class="row">
+<p>&laquo;Высоколиквидные активы банков составили 12,6 трлн тенге или 31,3% от активов, что позволяет банкам обслуживать свои обязательства перед клиентами в полном объеме&raquo;, - сообщил финрегулятор.</p>
+</div>
+<div class="row">
+<p>Кредиты экономике за июль 2022 года выросли на 1,6% и составили 20,4 трлн тенге. Рост данного показателя с начала 2022 года составил 10,1% или 1,9 трлн тенге. Кредиты в национальной валюте за июль 2022 года увеличились на 2,1%, до 18,6 трлн тенге, кредиты в иностранной валюте снизились на 3,7%, до 1,7 трлн тенге. В отраслевой разбивке основная доля кредитов приходится на промышленность (34,2%), торговлю (21,3%), строительство (7,5%) и транспорт (5,8%).</p>
+</div>
+<div class="row">
+<p>&laquo;Кредиты юридическим лицам составили 8,0 трлн тенге, снизившись за июль 2022 года на 1,2%. При этом с начала текущего года рост данного показателя составил 2,9%, за аналогичный период 2021 года был зафиксирован рост на 1,8%. На снижение активности в сегменте корпоративного кредитования повлияло приостановление кредитной деятельности российских дочерних банков, а также ужесточение денежно-кредитных условий в результате роста инфляции&raquo;, - пояснили в АРРФР.</p>
+</div>
+<div class="row">
+<p>При этом займы крупному бизнесу увеличились с начала 2022 года на 8,9%, до 4,0 трлн тенге, займы МСБ (включая ИП) &ndash; на 3,6%, до 5,7 трлн тенге.</p>
+</div>
+<blockquote class="longrid__figure ">
+<p>&laquo;Кредиты физических лиц составили 12,4 трлн тенге, увеличившись за июль 2022 года на 3,4%, с начала текущего года рост составил 15,3%. Рост кредитов физическим лицам обусловлен увеличением ипотечного кредитования на 3,3%, до 4,0 трлн тенге в результате продолжения реализации льготных государственных ипотечных программ, а также ростом потребительских займов на 3,9%, до 6,9 трлн тенге&raquo;, - указывается в распространенной информации.</p>
+</blockquote>
+<div class="row">
+<p>На 1 августа 2022 года уровень займов NPL по банковскому сектору составил 828 млрд тенге или 3,8% от общего ссудного портфеля, увеличившись на 0,5 п.п. или 58 млрд тенге. На 1 января 2022 года &ndash; 3,3% или 669 млрд тенге. В портфеле юридических лиц уровень займов с просроченной задолженностью свыше 90 дней составил 4,1% или 396 млрд тенге, в портфеле физических лиц &ndash; 3,7% или 432 млрд тенге. Покрытие провизиями неработающих займов составляет 72,1%.</p>
+</div>
+<div class="row">
+<p>&nbsp;Собственный капитал банков вырос в июле текущего года на 7,2%, до 5,65 трлн тенге. На 1 августа 2022 года коэффициент достаточности основного капитала (к1) составил 17,6%, собственного капитала (к2) &ndash; 21%, что существенно превышает установленные законодательством нормативы и обеспечивает покрытие потенциальных рисков в банковском секторе.</p>
+</div>
+<div class="row">
+<p>Обязательства банковского сектора за июль 2022 года выросли на 2,2%, до 35,5 трлн тенге в результате увеличения вкладов клиентов на 4,8%, до 27,7 трлн тенге (доля в структуре обязательств 78,1%). С начала текущего года обязательства банков выросли на 7,2%.</p>
+</div>
+<div class="row">
+<p>Депозиты резидентов в депозитных организациях в июле 2022 года увеличились на 3,3%, до 28,1 трлн тенге (с начала года рост &ndash; 3,5%). Депозиты юридических лиц увеличились на 4,8%, до 14,5 трлн тенге, депозиты физических лиц - на 1,7%, до 13,6 трлн тенге.</p>
+</div>
+<div class="row">
+<p>Депозиты в национальной валюте за июль 2022 года выросли на 3,1%, до 18,1 трлн тенге, в иностранной валюте - на 3,5%, до 9,9 трлн тенге. В результате уровень долларизации на 1 августа 2022 года составил 35,4% по сравнению с 36,0% на начало 2022 года.</p>
+</div>
+<div>
+<p>На фоне повышения базовой ставки увеличивается стоимость фондирования. Средневзвешенная ставка вознаграждения по срочным депозитам в национальной валюте небанковских юридических лиц в июле 2022 года составила 12,3% (в декабре 2021 года &ndash; 7,4%), по депозитам физических лиц &ndash; 11,8% (в декабре 2021 года &ndash; 8,0%).</p>
+<p>&nbsp;</p>
+<p>Источник: Kapital.kz</p>
+</div>
+</body>
+</html>5:["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L13",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Статьи"}]]}],["$","img",null,{"src":"/ardfm/uploads/2022/9/12/563104531fabe856b49b8fa166e94f6d_original.586203.png","alt":"","className":"w-full max-h-96 object-cover rounded-xl mb-6","loading":"lazy"}],["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Кредиты казахстанцев выросли до 12,4 трлн тенге"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"9 сентября 2022 г."}],["$","$L14",null,{"html":"$15"}]]}]
+b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+16:I[27201,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"IconMark"]
+8:null
+12:[["$","title","0",{"children":"PayGuard — Проверка реквизитов и безопасный перевод"}],["$","meta","1",{"name":"description","content":"PayGuard — сервис проверки и безопасного сопровождения финансовых операций в Казахстане. Проверка ИИН, БИН, статуса выплат и верификация получателей."}],["$","link","2",{"rel":"manifest","href":"/ardfm/manifest.json","crossOrigin":"$undefined"}],["$","meta","3",{"name":"keywords","content":"PayGuard,проверка реквизитов,безопасный перевод,верификация получателя,проверка ИИН,проверка БИН,финансовая безопасность Казахстан"}],["$","meta","4",{"property":"og:title","content":"PayGuard — Проверка реквизитов и безопасный перевод"}],["$","meta","5",{"property":"og:description","content":"Сервис проверки и безопасного сопровождения финансовых операций в Казахстане"}],["$","meta","6",{"property":"og:site_name","content":"PayGuard"}],["$","meta","7",{"property":"og:locale","content":"ru_RU"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"PayGuard — Проверка реквизитов и безопасный перевод"}],["$","meta","11",{"name":"twitter:description","content":"Сервис проверки и безопасного сопровождения финансовых операций в Казахстане"}],["$","link","12",{"rel":"icon","href":"/ardfm/favicon.ico"}],["$","link","13",{"rel":"apple-touch-icon","href":"/ardfm/apple-touch-icon.svg"}],["$","$L16","14",{}]]

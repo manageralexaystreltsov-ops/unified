@@ -1,0 +1,23 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+8:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+9:"$Sreact.suspense"
+4:T10ad,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Правлением Агентства по регулированию и развитию финансового рынка принято постановление №42 от 3 апреля <strong>&laquo;</strong><strong>Об утверждении Правил выдачи согласия на назначение (избрание) на должность руководящего работника банка, банковского холдинга, филиала банка &ndash; нерезидента Республики Казахстан, страховой (перестраховочной) организации, страхового холдинга, филиала страховой (перестраховочной) организации &ndash; нерезидента Республики Казахстан, страхового брокера, филиала страхового брокера &ndash; нерезидента Республики Казахстан, единого накопительного пенсионного фонда, добровольного накопительного пенсионного фонда, акционерного общества &laquo;Фонд гарантирования страховых выплат&raquo;, профессионального участника рынка ценных бумаг, включая критерии отсутствия безупречной деловой репутации, документы, необходимые для получения согласия, особенностей по наличию трудового стажа для кандидатов, обладающих профессиональной квалификацией, подтвержденной международными сертификатами, и перечня таких сертификатов</strong><strong>&raquo;</strong>.</p>
+<p>Проект разработан в рамках реализации статьи 9-4 Закона РК &laquo;О государственном регулировании, контроле и надзоре финансового рынка и финансовых организаций&raquo;. Документом <strong>унифицирован подход</strong> по согласованию руководящих работников для всех субъектов финансового рынка.</p>
+<p>Предусматривается порядок рассмотрения документов кандидатов на соответствие квалификационным требованиям, включая образование, безупречную деловую репутацию, стаж и опыт работы на руководящих должностях. Также предусмотрены особенности по наличию трудового стажа для кандидатов, обладающих профессиональной квалификацией, подтвержденной международными сертификатами, и перечень таких сертификатов.</p>
+<p>Проект сохраняет действующие подходы по порядку выдачи уполномоченным органом согласия на назначение (избрание) на должность руководящего работника субъекта финансового рынка, включая критерии отсутствия безупречной деловой репутации, а также, перечень документов, необходимых для получения согласия.</p>
+<p>С полным текстом документа можно ознакомиться <a href="https://www.gov.kz/memleket/entities/ardfm/documents/details/994396?lang=ru">на сайте Агентства</a>.</p>
+<p><strong>&nbsp;</strong><strong>Управление внешних коммуникаций</strong></p>
+<p><a href="mailto:press@finreg.kz"><strong>press@finreg.kz</strong></a></p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],["$","img",null,{"src":"/ardfm/uploads/2025/7/3/a4dbcd50c98f96b199cf1c233bccaecf_original.5069616.jpg","alt":"","className":"w-full max-h-96 object-cover rounded-xl mb-6","loading":"lazy"}],["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"О правилах выдачи согласия на назначение руководящих работников финансового сектора"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"9 апреля 2026 г."}],"$undefined",["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],"$L5","$L6"],"$L7"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+5:["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}]
+6:["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]
+7:["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]
+a:null

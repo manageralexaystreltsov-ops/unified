@@ -1,0 +1,26 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+8:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+9:"$Sreact.suspense"
+4:T1147,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p><i><b>Постановлением Правления Агентства Республики Казахстан по&nbsp;регулированию и&nbsp;надзору финансового рынка и&nbsp;финансовых организаций (далее &ndash; Агентство) одобрена выдача Эльдару Сарсенову согласия на приобретение статуса крупного (косвенного) участника АО &laquo;Нурбанк&raquo; (далее &ndash; Банк). Данный статус дает право приобрести 100% доли участия в ТОО &laquo;JP Finance Group&raquo;, и соответственно косвенно приобрести 87,87% к количеству размещенных (за вычетом привилегированных и выкупленных) акций и (или) к количеству голосующих акций Банка. &nbsp;</b></i></p>
+<p>С момента фактического приобретения Эльдаром Сарсеновым доли участия в ТОО &laquo;JP Finance Group&raquo; и соответственно вступления в статус косвенного крупного участника Банка, Эльдар Сарсенов должен покинуть пост Председателя правления АО &laquo;Нурбанк&raquo;.</p>
+<p>В сентябре 2021 года международное агентство S&amp;P Global Ratings подтвердило долгосрочный и краткосрочный кредитные рейтинги &laquo;Нурбанка&raquo; на уровне &laquo;В-/В&raquo; и долгосрочный рейтинг банка по национальной шкале на уровне &laquo;kzBB-&raquo;. Прогноз - &laquo;Стабильный&raquo;.&nbsp;Как отметили эксперты S&amp;P Global Ratings, решение основано на постепенном улучшении качества активов Банка благодаря поддержке со стороны государства и собственника. Данный прогноз отражает ожидания S&amp;P Global Ratings того, что Банк сможет постепенно улучшать качество активов и будет поддерживать запасы капитала в объеме, достаточном для запланированного развития бизнеса. Рейтинговое агентство ожидает, что Банк также сможет поддерживать стабильный профиль фондирования и достаточные запасы ликвидности.</p>
+<p>&nbsp;</p>
+<p><em><u>Для справки: </u></em></p>
+<p><em>По состоянию на 1 сентября 2021 года Банк соблюдает все нормативы, установленные для банков второго уровня. Нарушения банковского законодательства в действиях Банка отсутствуют.</em></p>
+<p><em>В марте 2020 года Банк стал участником государственной Программы повышения финансовой устойчивости банковского сектора. В рамках Программы акционером увеличен капитал Банка на 20 млрд.тенге. </em></p>
+<p><em>По результатам 8 месяцев 2021 года деятельность Банк прибыльна. </em><em>Активы Банка составили 448,2 млрд тенге, что на 4,8% больше по сравнению с 8 месяцами прошлого года.</em><em> Банком продолжается работа по улучшению качества активов в соответствии с Планом мероприятий в рамках Программы.</em></p>
+<p><strong><em>&nbsp;</em></strong><strong><em>&nbsp;</em></strong></p>
+<p><strong><em>П</em></strong><strong><em>ресс служба +7 727 237 1090, press@finreg.kz</em></strong></p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],"$undefined",["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"О смене крупного участника АО «Нурбанк»"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"22 сентября 2021 г."}],null,["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],"$L5","$L6"],"$L7"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+5:["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}]
+6:["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]
+7:["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]
+a:null

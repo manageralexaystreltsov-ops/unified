@@ -1,0 +1,24 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Tc0b,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Правительством Республики Казахстан принято постановление Правительства Республики Казахстан от 2 октября 2025 года № 818 <strong>&laquo;Об определении критериев осуществления торгов ценными бумагами на бирже&raquo;</strong>.</p>
+<p>Постановление разработано в реализацию подпункта 13) статьи 436 и подпункта 7) статьи 681 Налогового кодекса Республики Казахстан от 18 июля 2025 года № 214-VIII.</p>
+<p>Постановлением предусматривается <strong>установление критериев ликвидности ценных бумаг для целей применения налоговых льгот в отношении дивидендов и вознаграждений</strong>, выплачиваемых по таким ценным бумагам. Также предусматриваются минимальные требования к объему и количеству сделок по акциям и паям паевых инвестиционных фондов, а также устанавливаются требования к доле акций в свободном обращении и наличию IPO (Initial Public Offering) либо SPO (Secondary Public Offering). Для долговых ценных бумаг предусмотрен критерий по объему выпуска, размещенного на бирже методом открытых торгов и находящегося в обращении.</p>
+<p>Указанные положения представляют собой <strong>переутверждение действующего регулирования</strong> в рамках реализации нового Налогового кодекса Республики Казахстан.</p>
+<p>Постановление направлено <strong>на повышение ликвидности фондового рынка </strong>за счет стимулирования компаний к активной торговле ценными бумагами, расширения предложения ценных бумаг на рыночных условиях в том числе за счет проведения IPO.</p>
+<p>С полным текстом документа можно ознакомиться на <a href="https://www.gov.kz/memleket/entities/ardfm/documents/details/906651">интернет-ресурсе</a> Агентства.</p>
+<p>&nbsp;</p>
+<p><strong>&nbsp;</strong></p>
+<p><strong>Управление внешних коммуникаций</strong></p>
+<p><strong>+7 (727) 237 10 89</strong></p>
+<p><a href="mailto:press@finreg.kz"><strong>press@finreg.kz</strong></a></p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],["$","img",null,{"src":"/ardfm/uploads/2025/10/7/28c396f7233fb531ceb862ea88c9c16b_original.84727.jpg","alt":"","className":"w-full max-h-96 object-cover rounded-xl mb-6","loading":"lazy"}],["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Об определении критериев осуществления торгов ценными бумагами на бирже"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"7 октября 2025 г."}],"$undefined",["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

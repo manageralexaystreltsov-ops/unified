@@ -1,0 +1,24 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Tc39,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p><strong>АРРФР хочет внести изменения, которые должны исключить обход правил по освобождению от налогов на дивиденды, передает<span>&nbsp;</span></strong><a href="https://lsm.kz/" target="_blank" rel="noopener"><strong>LS</strong></a><strong>.</strong></p>
+<p>Согласно проекту постановления, к существующим требованиям будет добавлен новый &ndash; количество ценных бумаг, принадлежащих миноритарным акционерам, должно составлять не менее 10% от общего количества бумаг и (или) размещение ценных бумаг путем первичного публичного размещения.</p>
+<p>Данная поправка предлагается в целях повышения ликвидности долевых ценных бумаг, а также исключения обхода критериев для освобождения от налогов дивидендов по долевым бумагам, находящимся в официальном списке фондовой биржи.&nbsp;</p>
+<p>Отметим, что в текущем законодательстве присутствуют следующие критерии:&nbsp;</p>
+<ul>
+<li>объем сделок с ценными бумагами составляет не менее 25 млн тенге в календарный месяц;</li>
+<li>количество сделок с ценными бумагами составляет не менее 50 сделок в календарный месяц.</li>
+</ul>
+<p>Документ размещен на сайте "Открытые НПА". Его публичное обсуждение продлится до 28 августа текущего года.&nbsp;</p>
+<p>Ранее в министерстве нацэкономики<span>&nbsp;</span><a href="https://t.me/qztrd/10825" target="_blank" rel="noopener">предложили<span>&nbsp;</span></a>отказаться от льгот на территории МФЦА, рассчитанных до 2066 года. И вместо этого ввести налог в 5% на прирост стоимости акций и дивиденды для бумаг, размещенных на AIX. Таким образом, в МНЭ хотят уравнять Астанинскую биржу с KASE, где намерены убрать соответствующее преимущество. При этом профучастники<span>&nbsp;</span><a href="https://lsm.kz/doveriya-net-otmena-l-got-v-mfca-mozhet-napugat-investorov--mnenie" target="_blank" rel="noopener">считают</a>, что это может подорвать доверие инвесторов к Казахстану.</p>
+<p><br /><span>Источник: Lsm.kz</span></p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Статьи"}]]}],null,["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"АРРФР хочет ввести новое правило на рынке ценных бумаг"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"15 августа 2024 г."}],["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

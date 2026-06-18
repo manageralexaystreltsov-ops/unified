@@ -1,0 +1,20 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:T731,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Агентство по регулированию и развитию финансового рынка (АРРФР) планирует ввести аутсорсинг для страхового брокера, сообщает АРРФР.&nbsp;</p>
+<p>&laquo;Правила работы страхового брокера (посредника между страховыми компаниями и их клиентами, который помогают людям выбрать подходящую страховую программу у одного страховщика или же сравнить между собой предложения нескольких компаний и предлагают широкий выбор полисов: каско, страхования жизни, имущества и другие &ndash; КазТАГ), дополняются аутсорсингом&raquo;, - говорится в проекте постановления АРРФР по внесению изменений и дополнений по вопросам регулирования страхового рынка.</p>
+<p>Согласно информации, страховой брокер может привлечь внешних подрядчиков для выполнения отдельных операций или бизнес-процессов.&nbsp;&nbsp;</p>
+<div><font size="4">Страховая организация несет полную ответственность за функции, переданные на аутсорсинг, добавлено в проекте постановления.</font></div>
+<div>&nbsp;</div>
+<div>&nbsp;</div>
+<div><font size="4">Источник: КазТАГ</font></div>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Статьи"}]]}],null,["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Аутсорсинг для страхового брокера в Казахстане планирует ввести АРРФР"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"11 ноября 2024 г."}],["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Макаров и партнёры — юридические услуги, финансы, безопасность</title>
+  <meta name="description" content="Экосистема юридических и финансовых сервисов: возврат денег от мошенников, документооборот, анти-фraud пособия, портал АРРФР. Казахстан.">
+  <meta name="theme-color" content="#0a1628">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy-950: #000d1a;
+      --navy-900: #001128;
+      --navy-800: #001f4d;
+      --navy-700: #002f6c;
+      --gold: #d4af37;
+      --gold-light: #e8cc6a;
+      --green: #00c853;
+      --text: #e8ecf4;
+      --text-muted: #8899b0;
+      --card-bg: rgba(0,31,77,0.4);
+      --card-border: rgba(77,138,196,0.15);
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: linear-gradient(135deg, var(--navy-950) 0%, var(--navy-900) 50%, #001a3a 100%);
+      color: var(--text);
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Header */
+    .header {
+      padding: 20px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+    .logo-icon {
+      width: 40px; height: 40px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+    }
+    .logo-text {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .logo-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+      font-weight: 400;
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 60px 24px 40px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .hero h1 {
+      font-size: clamp(28px, 5vw, 48px);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 16px;
+      background: linear-gradient(135deg, #fff 30%, var(--gold-light));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero p {
+      font-size: clamp(15px, 2vw, 18px);
+      color: var(--text-muted);
+      max-width: 600px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    /* Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px 24px 80px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 32px;
+      text-decoration: none;
+      color: var(--text);
+      transition: all 0.3s ease;
+      backdrop-filter: blur(10px);
+      position: relative;
+      overflow: hidden;
+    }
+    .card:hover {
+      border-color: var(--gold);
+      transform: translateY(-4px);
+      box-shadow: 0 16px 48px rgba(212,175,55,0.12);
+    }
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+    .card:hover::before { opacity: 1; }
+
+    .card-icon {
+      width: 56px; height: 56px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .card h2 {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .card p {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .card-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+    .tag {
+      font-size: 11px;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-weight: 500;
+    }
+
+    .card-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--gold);
+      transition: gap 0.2s;
+    }
+    .card:hover .card-link { gap: 10px; }
+
+    /* Color variants */
+    .card--lawyer .card-icon { background: rgba(0,200,83,0.15); }
+    .card--lawyer .tag { background: rgba(0,200,83,0.12); color: #00e676; }
+    .card--lawyer:hover { border-color: rgba(0,200,83,0.4); }
+
+    .card--hrl .card-icon { background: rgba(77,138,196,0.15); }
+    .card--hrl .tag { background: rgba(77,138,196,0.12); color: #80b0d8; }
+    .card--hrl:hover { border-color: rgba(77,138,196,0.4); }
+
+    .card--ardfm .card-icon { background: rgba(212,175,55,0.15); }
+    .card--ardfm .tag { background: rgba(212,175,55,0.12); color: var(--gold-light); }
+
+    .card--docs .card-icon { background: rgba(255,152,0,0.15); }
+    .card--docs .tag { background: rgba(255,152,0,0.12); color: #ffb74d; }
+    .card--docs:hover { border-color: rgba(255,152,0,0.4); }
+
+    /* Stats */
+    .stats {
+      display: flex;
+      justify-content: center;
+      gap: 48px;
+      padding: 0 24px 40px;
+      max-width: 800px;
+      margin: 0 auto;
+      flex-wrap: wrap;
+    }
+    .stat {
+      text-align: center;
+    }
+    .stat-value {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--gold);
+    }
+    .stat-label {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      padding: 32px 24px;
+      border-top: 1px solid var(--card-border);
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .footer p {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* Mobile */
+    @media (max-width: 640px) {
+      .header { padding: 16px; }
+      .grid { padding: 16px; gap: 16px; }
+      .card { padding: 24px; }
+      .stats { gap: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <a href="/" class="logo">
+      <div class="logo-icon">⚖️</div>
+      <div>
+        <div class="logo-text">Макаров и партнёры</div>
+        <div class="logo-sub">Экосистема юридических сервисов</div>
+      </div>
+    </a>
+  </header>
+
+  <section class="hero">
+    <h1>Юридические и финансовые сервисы в Казахстане</h1>
+    <p>Профессиональные инструменты для возврата средств, документооборота и финансовой безопасности</p>
+  </section>
+
+  <div class="stats">
+    <div class="stat">
+      <div class="stat-value">12,8 млрд ₸</div>
+      <div class="stat-label">Возвращено клиентам</div>
+    </div>
+    <div class="stat">
+      <div class="stat-value">3 400+</div>
+      <div class="stat-label">Дел выиграно</div>
+    </div>
+    <div class="stat">
+      <div class="stat-value">98%</div>
+      <div class="stat-label">Успешных возвратов</div>
+    </div>
+  </div>
+
+  <div class="grid">
+
+    <!-- Lawyer Landing -->
+    <a href="lawyer/" class="card card--lawyer">
+      <div class="card-icon">⚖️</div>
+      <h2>Возврат денег от мошенников</h2>
+      <p>Лендинг юриста Сергея Макарова. Бесплатная консультация, гонорар успеха, возврат средств по закону РК.</p>
+      <div class="card-tags">
+        <span class="tag">Гонорар успеха</span>
+        <span class="tag">Бесплатная консультация</span>
+        <span class="tag">Казахстан</span>
+      </div>
+      <span class="card-link">Открыть сайт →</span>
+    </a>
+
+    <!-- HRL Documents -->
+    <a href="hrl/" class="card card--hrl">
+      <div class="card-icon">📄</div>
+      <h2>HR & Legal — Документы</h2>
+      <p>Система электронного документооборота: отчёты регулятора, исковые заявления, договоры с биометрической подписью.</p>
+      <div class="card-tags">
+        <span class="tag">Договоры</span>
+        <span class="tag">Иски</span>
+        <span class="tag">Электронная подпись</span>
+      </div>
+      <span class="card-link">Открыть систему →</span>
+    </a>
+
+    <!-- ARDFM Portal -->
+    <a href="https://govkz.online" class="card card--ardfm">
+      <div class="card-icon">🏛️</div>
+      <h2>Портал АРРФР</h2>
+      <p>Информационный портал Агентства по регулированию финансового рынка. Реестр выплат, проверка статуса, документы.</p>
+      <div class="card-tags">
+        <span class="tag">Реестр выплат</span>
+        <span class="tag">gov.kz</span>
+        <span class="tag">i18n</span>
+      </div>
+      <span class="card-link">Перейти на портал →</span>
+    </a>
+
+    <!-- Anti-Fraud Docs -->
+    <a href="docs/" class="card card--docs">
+      <div class="card-icon">🛡️</div>
+      <h2>Анти-фрод пособия</h2>
+      <p>Полные практические пособия по защите от мошенничества: схемы, методы, кейсы, скрипты холодных звонков.</p>
+      <div class="card-tags">
+        <span class="tag">Пособия</span>
+        <span class="tag">Скрипты</span>
+        <span class="tag">Кейсы</span>
+      </div>
+      <span class="card-link">Читать пособия →</span>
+    </a>
+
+  </div>
+
+  <footer class="footer">
+    <p>© 2026 Макаров и партнёры · Казахстан · Все права защищены</p>
+  </footer>
+
+</body>
+</html>

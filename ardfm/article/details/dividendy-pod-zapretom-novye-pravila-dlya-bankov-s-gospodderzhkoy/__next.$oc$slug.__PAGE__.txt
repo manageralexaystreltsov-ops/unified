@@ -1,0 +1,22 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Tdd1,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p><strong>АРРФР утвердило новые правила распределения прибыли для банков, получавших господдержку, передает&nbsp;<a href="https://lsm.kz/" target="_blank" rel="noopener">LS</a>.<br /></strong></p>
+<p>Теперь БВУ не смогут направлять на дивиденды доходы, сформированные за счет госпомощи. Речь идет, в частности, о дисконте по льготному финансированию, высвобожденных провизиях и положительной переоценке активов.</p>
+<p>Кроме того, для выплаты дивидендов или проведения обратного выкупа акций банкам необходимо досрочно вернуть госсредства. При этом сумма возврата должна быть не меньше объема выплат акционерам. Также вводится требование рассчитывать прибыль для распределения за вычетом всех эффектов от господдержки. Корректировки распространяются в том числе на прибыль прошлых лет. Дополнительно банки обязали подтверждать расчеты отдельным отчетом независимого аудитора.</p>
+<p>Помимо этого, ограничения затронули крупных акционеров: снизить долю в банке можно будет только при условии возврата господдержки либо наличия плана по ее досрочному погашению. Таким образом, регулятор усиливает контроль за использованием государственных средств и ограничивает возможность их косвенного распределения через дивиденды.</p>
+<p>Постановление вводится в действие через 10 дней со дня его первого официального опубликования.</p>
+<p>По данным АРРФР, на 1 января три БВУ имеют на балансе средства господдержки на общую сумму 1,1 трлн тенге, в том числе Alatau City &ndash; 950,2 млрд тенге, Евразийский &ndash; 120 млрд тенге, Нурбанк &ndash; 42,3 млрд тенге. Долг перед государством полностью досрочно погасили Halyk, RBK и БЦК.</p>
+<p>Ранее LS писал, что казахстанские банки остаются&nbsp;<a href="https://lsm.kz/povyshenie-bazovoj-stavki-ne-ostuzhaet-potrebkreditovanie--mnenie" target="_blank" rel="noopener">прибыльными</a>, несмотря на новые налоги и ужесточения.&nbsp;</p>
+<p>В январе в АРРФР&nbsp;<a href="https://lsm.kz/banki-dolzhny-gosudarstvu-bolee-1-trln-tenge" target="_blank" rel="noopener">сообщали</a>, что три БВУ все еще должны государству более 1 трлн тенге.&nbsp;</p>
+<p>Источник: Lsm.kz</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Статьи"}]]}],null,["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Дивиденды под запретом: новые правила для банков с господдержкой"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"8 апреля 2026 г."}],["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

@@ -1,0 +1,93 @@
+1:"$Sreact.fragment"
+2:I[50612,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"ShellWrapper"]
+3:I[39756,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"default"]
+4:I[37457,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"default"]
+6:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+a:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"ViewportBoundary"]
+c:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"MetadataBoundary"]
+e:I[68027,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"default",1]
+:HL["/ardfm/_next/static/chunks/08sl599xq1uyq.css","style"]
+:HL["/ardfm/_next/static/chunks/0tahwjcvha7hj.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap","style"]
+0:{"P":null,"c":["","article","details","123700",""],"q":"","i":false,"f":[[["",{"children":[["slug","article/details/123700","oc",null],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/ardfm/_next/static/chunks/08sl599xq1uyq.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/ardfm/_next/static/chunks/0tahwjcvha7hj.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/ardfm/_next/static/chunks/155ql1nmosujs.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","className":"notranslate","children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","href":"/ardfm/favicon.ico","sizes":"any"}],["$","link",null,{"rel":"icon","href":"/ardfm/favicon.svg","type":"image/svg+xml"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap","rel":"stylesheet"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"PayGuard\",\"alternateName\":\"PayGuard.kz\",\"description\":\"Сервис проверки и безопасного сопровождения финансовых операций в Казахстане\",\"url\":\"https://payguard.kz\",\"address\":{\"@type\":\"PostalAddress\",\"addressCountry\":\"KZ\",\"addressLocality\":\"Алматы\",\"streetAddress\":\"ул. Жибек Жолы, 135\",\"postalCode\":\"050000\"},\"contactPoint\":{\"@type\":\"ContactPoint\",\"contactType\":\"customer support\",\"url\":\"https://t.me/payguard_support_bot\",\"availableLanguage\":[\"Russian\",\"Kazakh\",\"English\"]},\"knowsAbout\":[\"Проверка реквизитов\",\"Верификация получателей\",\"Безопасные переводы\",\"Проверка ИИН/БИН\",\"Финансовая безопасность\"]}"}}]]}],["$","body",null,{"children":["$","$L2",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":["$L5",[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true,"nonce":"$undefined"}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],{},null,false,null]},null,false,"$@9"]},null,false,null],["$","$1","h",{"children":[null,["$","$La",null,{"children":"$Lb"}],["$","div",null,{"hidden":true,"children":["$","$Lc",null,{"children":["$","$7",null,{"name":"Next.Metadata","children":"$Ld"}]}]}],null]}],false]],"m":"$undefined","G":["$e",[["$","link","0",{"rel":"stylesheet","href":"/ardfm/_next/static/chunks/08sl599xq1uyq.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],"$Lf"]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"ssBGOqYjLxjqrJE6LvdnV"}
+10:[]
+9:"$W10"
+f:["$","link","1",{"rel":"stylesheet","href":"/ardfm/_next/static/chunks/0tahwjcvha7hj.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+11:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+12:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+13:T3b46,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Директор Департамента информационной и кибербезопасности АРРФР Роман Перминов рассказал об основных угрозах и мерах борьбы с ними<br /><br /></p>
+<div class="row">
+<p><i>Хакерская активность стала рядовой частью жизни не только для специалистов кибербезопасности, но и для всех граждан. Клиенты финансовых организаций привыкли жить в условиях постоянных DDoS-атак, фишинговых рассылок и других элементов деятельности кирберпреступников. На сегодняшний день общество столкнулось с тем, что утечка данных &ndash; это не эфемерное понятие, а конкретные адреса, номера телефонов и банковских карт, и другая чувствительная информация о конкретных людях.</i></p>
+</div>
+<blockquote class="longrid__figure ">
+<p>&laquo;Угрозы развиваются и адаптируются к постоянно улучшающемуся контролю безопасности, поэтому мы можем сделать некоторые выводы, основываясь на статистике и наблюдая за развитием новых вредоносных программ и методов хакерских группировок&raquo;, - рассказывает директор Департамента информационной и кибербезопасности АРРФР Роман Перминов.</p>
+</blockquote>
+<div class="row">
+<p>Практически повсеместно на финансовом рынке используются библиотеки с открытым исходным кодом (Open Source) &ndash; это программное обеспечение, исходный код которого свободно распространяется и доступен для изменения. Сюда относятся различные пользовательские программы, компоненты, библиотеки, которые используют разработчики для создания своих проектов.</p>
+</div>
+<div class="row">
+<p>До 78% кода в аппаратных и программных кодовых базах состоит из библиотек с открытым исходным кодом и не разрабатывается собственными силами, а хранятся в библиотеках - репозиториях. Многие приложения и службы создаются с использованием библиотек с открытым исходным кодом.</p>
+</div>
+<div class="row">
+<p>Именно поэтому библиотеки программного обеспечения с открытым исходным кодом стали основной мишенью. Открытые библиотеки создают риски для организаций и пользователей, зачастую из-за компрометации учетных записей разработчиков. Компрометация становится возможной, как правило, из-за отсутствия многофакторной аутентификации, что приводит к вставке вредоносного кода в широко используемые библиотеки.</p>
+</div>
+<div class="row">
+<p>Основными контрмерами против таких атак на цепочку поставок являются качественные проверки исходных кодов, которые невозможны без применения специализированных программных продуктов &ndash; сканеров исходных кодов. Финансовым организациям следует уделять особое внимание этому направлению.</p>
+</div>
+<div class="row">
+<p>Разрушительный и другой вредоносный код также может быть преднамеренно вставлен подлинным автором библиотеки как форма хактивизма или политического протеста. Одна из значимых тенденций 2023 года &mdash; это политически или социально мотивированные хакерские атаки, а также спонсируемые иностранными государствами кибератаки на противников. Политически мотивированные атаки могут быстро нанести ущерб не только финансовому рынку, но и всей экономике или даже вызвать беспорядки.</p>
+</div>
+<div class="row">
+<p>Повышению устойчивости систем обеспечения информационной безопасности финансовых организаций способствует периодическое проведение аудита информационной безопасности, тестирования на проникновение и иных форм проверки состояния системы управления информационной безопасностью. При этом следует помнить, что взгляд изнутри не всегда может быть достаточно независимым и объективным, в связи с чем целесообразно привлекать сторонних специалистов.</p>
+</div>
+<div class="row">
+<p>С учетом опыта повсеместного карантина постепенно приходит понимание, что местонахождение сотрудников финансовых организаций или устройств, которые они используют, не так важны, как раньше. Вместо этого компании принимают решения на основе данных, а культура рабочего места больше зависит от того, ЧТО вы делаете, а не ГДЕ вы это делаете. В 2023 году продолжает развиваться гибридный мир, где исчезают барьеры между цифровой и реальной жизнью.</p>
+</div>
+<div class="row">
+<p>Поскольку гибкость становится приоритетом, финансовый рынок сталкивается с проблемой защиты безопасности и конфиденциальности своих данных, ведь они легко перемещаются с нескольких устройств и сетей, а также используют разные платформы для коммуникаций.</p>
+</div>
+<blockquote class="longrid__figure ">
+<p>&laquo;Поэтому Агентство обращает внимание не только на организацию внутренних процессов обеспечения информационной безопасности и безопасности информационно-коммуникационной инфраструктуры финансовых организаций, но и на их взаимодействие с внешним миром, в первую очередь с операторами связи. Особое внимание следует уделять положениям в договорах, касающихся вопросов ответственности за обеспечение информационной безопасности&raquo;, - рассказывает Роман Перминов.</p>
+</blockquote>
+<div class="row">
+<p>Поскольку ландшафт угроз продолжает расширяться, Агентство по регулированию и развитию финансового рынка продолжит совершенствовать требования для создания на финансовом рынке надлежащего уровня кибербезопасности. В 2023 году повышенное внимание уделяется не только регулированию, но и соответствию требованиям кибербезопасности, которые помогут финансовым организациям защитить свои системы и данные.</p>
+</div>
+<div class="row">
+<p>Не менее важным является развитие Отраслевого центра информационной безопасности Агентства и его автоматизированной информационной системы по сбору и обработке информации о событиях и инцидентах информационной безопасности на финансовом рынке Qainar, наполнение ее аналитическим функционалом, позволяющим оценивать состояние кибербезопасности финансового рынка и генерировать предупреждения об актуальных угрозах банкам и другим финансовым организациям.</p>
+</div>
+<div class="row">
+<p>В текущем году продолжаются атаки на устаревшую двухфакторную аутентификацию, такую как СМС, а также атаки на решения для многофакторной аутентификации на основе push-уведомлений. Также активизируются фишинг и другие атаки, предназначенные для захвата токенов аутентификации.</p>
+</div>
+<div class="row">
+<p>В такой сложной ситуации набирает популярность модель безопасности - Нулевое доверие (Zero Trust), когда любая транзакция, пользователь или устройство являются несанкционированными до тех пор, пока не доказано обратное. Причем достоверность транзакции, пользователя или устройства должна подтверждаться вновь и вновь.</p>
+</div>
+<div class="row">
+<p>Финансовые организации также продолжают совершенствовать используемые методы аутентификации. Альтернативы паролям набирают обороты, но пока не уничтожили традиционный метод аутентификации. Больше веб-сайтов и приложений предлагают альтернативные механизмы аутентификации, многие из которых включают биометрию. Многие пользователи и организации постепенно переходят на менеджеры паролей, беспарольные и аппаратные идентификационные токены.</p>
+</div>
+<div class="row">
+<p>Финансовые организации с высоким уровнем цифровой зрелости изменяют подход к разработке своих продуктов. В новых условиях эффективно выстроенная стратегия кросс-функционального взаимодействия сотрудников из разных подразделений позволяет интегрировать обеспечение безопасности на всех уровнях жизненного цикла продукта и тем самым снизить риски, в том числе за счет контроля и прозрачности процессов внутри организации. Методология DevSecOps продолжит свое проникновение в сегмент финансов, влияя на его развитие в ближайшее время.</p>
+</div>
+<blockquote class="longrid__figure ">
+<p>&laquo;В этой связи Агентством акцентируется необходимость постоянного повышения квалификации работников, обеспечивающих информационную и кибербезопасность финансовых организаций, в особенности банков&raquo;, - подчеркнул представитель финрегулятора.</p>
+</blockquote>
+<div class="row">
+<p>Также растет спрос на аутсорсинг. Сервисная модель набирает популярность, потому что предоставляет доступ к экспертизе, которая является дефицитной на рынке, а также обеспечивает прозрачность ответственности и критериев качества. Наблюдается рост использования гибридных моделей, которые объединяют собственную ИБ-инфраструктуру финансовых организаций и сторонние сервисы кибербезопасности.</p>
+</div>
+<blockquote class="longrid__figure ">
+<p>&laquo;В целом состояние кибербезопасности не особо отличается от страны к стране. В этом плане в Казахстане доминируют те же тренды, что и на мировом рынке. При этом за прошедший год на финансовом рынке Казахстана резонансных инцидентов кибербезопасности не отмечалось&raquo;, - подытожил Роман Перминов.</p>
+</blockquote>
+<p>&nbsp;</p>
+<p>Источник: Kapital.kz</p>
+<p>&nbsp;</p>
+</body>
+</html>5:["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L11",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Статьи"}]]}],null,["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Обзор кибербезопасности на финансовом рынке"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"11 мая 2023 г."}],["$","$L12",null,{"html":"$13"}]]}]
+b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+14:I[27201,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"IconMark"]
+8:null
+d:[["$","title","0",{"children":"PayGuard — Проверка реквизитов и безопасный перевод"}],["$","meta","1",{"name":"description","content":"PayGuard — сервис проверки и безопасного сопровождения финансовых операций в Казахстане. Проверка ИИН, БИН, статуса выплат и верификация получателей."}],["$","link","2",{"rel":"manifest","href":"/ardfm/manifest.json","crossOrigin":"$undefined"}],["$","meta","3",{"name":"keywords","content":"PayGuard,проверка реквизитов,безопасный перевод,верификация получателя,проверка ИИН,проверка БИН,финансовая безопасность Казахстан"}],["$","meta","4",{"property":"og:title","content":"PayGuard — Проверка реквизитов и безопасный перевод"}],["$","meta","5",{"property":"og:description","content":"Сервис проверки и безопасного сопровождения финансовых операций в Казахстане"}],["$","meta","6",{"property":"og:site_name","content":"PayGuard"}],["$","meta","7",{"property":"og:locale","content":"ru_RU"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"PayGuard — Проверка реквизитов и безопасный перевод"}],["$","meta","11",{"name":"twitter:description","content":"Сервис проверки и безопасного сопровождения финансовых операций в Казахстане"}],["$","link","12",{"rel":"icon","href":"/ardfm/favicon.ico"}],["$","link","13",{"rel":"apple-touch-icon","href":"/ardfm/apple-touch-icon.svg"}],["$","$L14","14",{}]]

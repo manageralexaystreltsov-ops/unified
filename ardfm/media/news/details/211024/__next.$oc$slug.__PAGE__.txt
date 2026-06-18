@@ -1,0 +1,21 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Tf42,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p align="justify">В Казахстане каждый год растет число пострадавших от финансовых пирамид. Только в 2020 году было выявлено более 100 подобных компаний, ущерб от которых составил миллиарды тенге, а число пострадавших достигло 40 тысяч человек. В документальном фильме от автора Рината Балгабаева рассказаны истории пяти казахстанцев, которые отдали мошенникам свои последние сбережения.</p>
+<p align="justify">Картина раскрывает скандальную историю &laquo;Гарант 24 Ломбард&raquo; и подобных компаний. Авторы фильма записали советы экспертов и комментарии правоохранительных органов.</p>
+<p align="justify"><em>Директор департамента методологии и пруденциального регулирования финансовых организаций АРРФР Даурен Салимбаев:</em></p>
+<blockquote>
+<p align="justify">&laquo;За 2020 год Агентством было выявлено около 80 подобных организаций, вся информация о них была передана в правоохранительные органы. Создается достаточно много новых компаний, это связано прежде всего с ожиданием населения возможности получить высокий доход. В любой пирамиде есть признаки сетевого маркетинга, то есть за привлечение новых участников ты получаешь определенный бонус. Соответственно люди для получения этих бонусов привлекают всё больше и больше людей: в первую очередь своих родственников, знакомых и друзей&raquo;.</p>
+</blockquote>
+<p align="justify">Авторы фильма рассказывают в 40-минутном видео, как ловко мошенники проявляют свои таланты, заманивая людей несуществующими гарантиями высокой доходности и возможностью быстрого обогащения. Пять героинь, среди которых домохозяйки, продавцы, бухгалтер повествуют, как попались на удочку устроителей финансовых пирамид.</p>
+<p align="justify">В фильме еще раз напоминается: финансовые пирамиды сегодня имеют множество обличий, среди которых жилищные кооперативы, инвестиционные компании, эстафеты в соцсетях и многое другое. Как распознать финансовую пирамиду и не стать жертвой мошенников, как правильно инвестировать свои накопления, а также повысить личную финансовую грамотность? Ответы на эти и многие другие вопросы можно найти в документальном <a href="https://www.youtube.com/watch?v=MvmaHHkc-7g" target="_blank" rel="noopener">фильме &laquo;Потомки фараонов&raquo;</a>.&nbsp;</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],"$undefined",["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Документальный фильм «Потомки фараонов» о жертвах финансовых пирамид"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"2 июня 2021 г."}],null,["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

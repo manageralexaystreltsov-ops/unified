@@ -1,0 +1,20 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Ta06,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Правлением Агентства Республики Казахстан по регулированию и развитию финансового рынка принято Постановление №40 от 31 марта 2026 года &laquo;О внесении изменений и дополнения в постановление Правления Агентства Республики Казахстан по регулированию и развитию финансового рынка от 31 июля 2024 года № 47 &laquo;Об утверждении Условий и Правил выдачи разрешения на право осуществления деятельности оператора электронной торговой площадки по продаже банковских и микрофинансовых активов&raquo;.</p>
+<p>Принятые поправки обусловлены включением в 2025 году процедуры по выдаче разрешения на осуществление деятельности оператора электронной торговой площадки по продаже банковских и микрофинансовых активов в Реестр государственных услуг. В этой связи положения нормативного правового акта приведены в соответствие с требованиями статей 14 и 23 Закона Республики Казахстан &laquo;О государственных и социально значимых услугах&raquo;.</p>
+<p>Основной целью принятия постановления является повышение качества и прозрачности оказания государственной услуги, а также создание условий для дальнейшей автоматизации процесса ее предоставления.</p>
+<p>С полным текстом Постановления можно ознакомиться на <a href="https://www.gov.kz/memleket/entities/ardfm/documents/details/993626?lang=ru">официальном сайте Агентства</a>.</p>
+<p><strong>&nbsp;</strong></p>
+<p><strong>Управление внешних коммуникаций</strong></p>
+<p><a href="mailto:press@finreg.kz"><strong>press@finreg.kz</strong></a></p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],["$","img",null,{"src":"/ardfm/uploads/2025/11/21/b19a2d7c4605813d54646f61f4424e9c_original.6983556.jpg","alt":"","className":"w-full max-h-96 object-cover rounded-xl mb-6","loading":"lazy"}],["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"О правилах выдачи разрешения на право осуществления деятельности оператора электронной торговой площадки по продаже банковских и микрофинансовых активов"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"9 апреля 2026 г."}],"$undefined",["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

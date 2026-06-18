@@ -1,0 +1,26 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+7:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+8:"$Sreact.suspense"
+4:T1198,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p><strong>В Казахстане изменится контроль за микрофинансовыми организациями, передает&nbsp;<a href="https://lsm.kz/" target="_blank" rel="noopener">LS</a>.&nbsp;</strong></p>
+<p>Как рассказал директор департамента регулирования небанковских организаций АРРФР&nbsp;<strong>Нуржан Бидайбек</strong>, одним из ключевых нововведений стало усиление риск-ориентированного надзора.</p>
+<p>"Мы переходим к модели "трех линий защиты", которая обеспечивает четкое разграничение функций и ответственности между бизнес-подразделениями, независимыми подразделениями риск-менеджмента и комплаенса, а также внутренним аудитом. Это позволит повысить качество управления рисками и внутреннего контроля в организациях", &ndash;&nbsp;пояснил он.</p>
+<p>Внедрение системы управления рисками будет осуществляться поэтапно. С 1 июля 2026 года соответствующие требования начнут применяться к микрофинансовым организациям, в структуре обязательств у которых преобладают привлеченные средства. С 1 января 2027 года &ndash; ко всем остальным участникам рынка.&nbsp;</p>
+<p>Для повышения ответственности управленческого состава МФО усиливаются квалификационные требования к их руководящим работникам &ndash; установлены требования к стажу работы в финансовой сфере.</p>
+<p>Кроме того, будет внедрен институт саморегулирования (СРО). Он будет наделен полномочиями по рассмотрению обращений потребителей финуслуг, проверке участников СРО и применению к ним внутренних мер. При этом агентство сохранит за собой все надзорные функции, сосредоточив внимание на высокорисковых субъектах и деятельности самих СРО.</p>
+<p>Законом также повышена ответственность субъектов рынка, вышедших за периметр надзора АРРФР. Отмечается, что ранее зафиксированы случаи злоупотреблений со стороны организаций, утративших статус МФО, по отношению к своим заемщикам путем чрезмерного увеличения их долговой нагрузки. Теперь лишенные лицензии организации и их правопреемники смогут взыскивать задолженность по потребительским микрокредитам , а также уступать права требованиям по такой задолженности, только в течение 24 месяцев после лишения лицензии. Перечень лиц, которым могут быть уступлены права требования, также ограничен.</p>
+<p>Кроме того, до 1 мая 2027 года продлен мораторий на продажу задолженности по потребительским микрокредитам физлиц коллекторским агентствам.</p>
+<p>16 января глава государства&nbsp;<a href="https://lsm.kz/prezident-podpisal-zakon-o-bankah" target="_blank" rel="noopener">подписал</a>&nbsp;закон "О банках и банковской деятельности".</p>
+<p>&nbsp;</p>
+<p>Источник: Lsm.kz</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Статьи"}]]}],null,["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"АРРФР усиливает контроль за микрофинансовым рынком"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"14 апреля 2026 г."}],["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],"$L5"],"$L6"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+5:["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]
+6:["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]
+9:null

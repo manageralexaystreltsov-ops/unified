@@ -1,0 +1,22 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Td7c,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<div class="description">Председатель Агентства по регулированию и развитию финансового рынка Мадина Абылкасымова 15 сентября 2025 года на рассмотрении законопроекта о банковской деятельности в Мажилисе сообщила об изменениях в сфере исламской банковской деятельности, передает корреспондент Zakon.kz.</div>
+<div class="content">
+<p>Она напомнила, что сегодня осуществление исламской банковской деятельности в Казахстане допускается исключительно через создание отдельного исламского банка.</p>
+<blockquote>"В настоящее время в Казахстане работают два исламских банка &ndash; иностранный банк "Коммерческий банк Абу-Даби" и казахстанский банк "Заман Банк". Их совокупная доля в активах и кредитном портфеле банковской системы составляет менее 0,5%. Законопроектом предусматривается предоставление универсальным банкам права осуществлять исламские банковские операции в формате "исламских окон" в рамках имеющейся лицензии", &ndash; сообщила Абылкасымова.</blockquote>
+<p>Для этого предлагается использовать модель "исламских окон", которая широко применяется в ОАЭ, Малайзии, Пакистане, Бахрейне, Катаре и Индонезии.</p>
+<p>По ее словам, модель "исламских окон" позволяет банкам создавать внутри своей структуры специализированные подразделения, предлагающие исламские продукты без необходимости создания отдельного банка.</p>
+<blockquote>"Учитывая специфику исламских финансов, предусмотрено организационное обособление исламской деятельности, раздельный учет и управление активами и обязательствами, выделение отдельного персонала, а также обязательное наличие совета по соответствию шариату, который утверждает финансовые продукты и проводит аудит", &ndash; добавила Абылкасымова.</blockquote>
+<p>Ранее мы писали, что у банков в Казахстане будет два вида&nbsp;<a href="https://www.zakon.kz/ekonomika-biznes/6490958-dva-vida-litsenzii-budet-u-bankov-v-kazakhstane.html" target="_blank" rel="noopener">лицензии</a>&nbsp;&ndash; базовая и универсальная.<br /><br />Источник: Zakon.kz</p>
+</div>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Статьи"}]]}],null,["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"\"Исламские окна\": новые полномочия получат универсальные банки в Казахстане"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"16 сентября 2025 г."}],["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

@@ -1,0 +1,21 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Tacc,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Мера призвана остановить практику бесконтрольных пролонгаций займов и&nbsp;защитить заемщиков от&nbsp;чрезмерной закредитованности</p>
+<p>Агентство по&nbsp;регулированию и&nbsp;развитию финансового рынка РК&nbsp;ужесточило требования к&nbsp;расчету долговой нагрузки. Согласно новому&nbsp;<a href="https://www.gov.kz/memleket/entities/ardfm/documents/details/970069?lang=ru" target="_blank" rel="noopener">постановлению</a>, микрофинансовые организации (МФО) теперь обязаны проводить повторный расчет коэффициента долговой нагрузки (КДН) при любом изменении условий договора, которое увеличивает долговые обязательства заемщика.</p>
+<p>Эта мера призвана остановить практику бесконтрольных пролонгаций займов и&nbsp;защитить заемщиков от&nbsp;чрезмерной закредитованности.</p>
+<div class="addedNews">
+<div class="addedNews__list"><span style="color: #3b4256; font-size: 20px;">Теперь МФО не могут просто продлить заем без проверки текущей финансовой состоятельности клиента. Если КДН превышает установленный порог (50% от доходов), выдача или изменение условий займа, увеличивающее нагрузку, ограничивается.</span></div>
+</div>
+<p>Тем самым регулятор блокирует практику бесконечных продлений микрокредитов, при которых сумма долга постоянно растет за&nbsp;счет пеней и&nbsp;вознаграждений без оценки реальной возможности человека платить.</p>
+<p>Ранее в&nbsp;Казахстане&nbsp;<a href="https://nationalbusiness.kz/news/v-kazahstane-uzhestochayut-pravila-raboti-mfo-4b5798/" target="_blank" rel="noopener">ввели</a>&nbsp;единый стандарт надзора за&nbsp;МФО. Документ&nbsp;запрещает недобросовестные практики продаж и&nbsp;устанавливает четкие сроки информирования клиентов.&nbsp;</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Статьи"}]]}],null,["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"АРРФР обязало МФО повторно рассчитывать коэффициент долговой нагрузки заемщиков"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"18 февраля 2026 г."}],["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

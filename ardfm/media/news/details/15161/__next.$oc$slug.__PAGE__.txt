@@ -1,0 +1,22 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Tc7b,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Агентство Республики Казахстан по регулированию и развитию финансового рынка напоминает заемщикам о порядке досрочного погашения кредитов.</p>
+<p>Досрочное погашение позволяет заемщику сократить переплату по процентам и ускорить исполнение долговых обязательств. Оно может быть <strong>полным</strong> &ndash; с закрытием всей задолженности, либо <strong>частичным</strong> &ndash; путем внесения суммы сверх установленного графика. При частичном погашении заемщики могут выбрать: уменьшение срока кредита при сохранении ежемесячного платежа либо снижение самого платежа при сохранении срока.</p>
+<p>Финансовые организации вправе устанавливать внутренний порядок досрочного погашения в рамках законодательства: минимальные суммы, сроки подачи заявлений и расчетные даты.</p>
+<p>Заемщикам рекомендуется заранее согласовать с банком способ перерасчета, порядок списания средств, особенности возврата страховых премий и процесс снятия обременения по ипотеке.</p>
+<p>Напомним, в целях усиления защиты прав потребителей финансовых услуг 31 августа 2025 года вступила в силу норма, согласно которой штрафные санкции за досрочное погашение будут применяться только к юридическим лицам. Физические лица могут погашать кредиты досрочно в любое время без уплаты неустоек. Эта норма распространяется на все договоры, включая ранее заключенные.</p>
+<p>Досрочные платежи уменьшают долговую нагрузку, укрепляют финансовую устойчивость и положительно отражаются на кредитной истории. Перед принятием решения о досрочном погашении заемщику важно оценить собственный финансовый резерв и возможные альтернативы использования свободных средств.</p>
+<p>&nbsp;</p>
+<p><strong>Управление внешних коммуникаций</strong></p>
+<p><strong><a href="mailto:press@finreg.kz">press@finreg.kz</a></strong></p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],["$","img",null,{"src":"/ardfm/uploads/2025/12/2/bbc3244cd20e46f4eb74d686fc88fbcc_original.3552005.jpg","alt":"","className":"w-full max-h-96 object-cover rounded-xl mb-6","loading":"lazy"}],["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Отмена штрафов за досрочное погашение: что важно знать заемщикам"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"2 декабря 2025 г."}],"$undefined",["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

@@ -1,0 +1,20 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:T9eb,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>В 2025 году Агентством завершен очередной цикл риск-ориентированного надзора в банковском секторе, в рамках которого проведена комплексная оценка по методологии SREP (Supervisory Review and Evaluation Process).</p>
+<p>Ежегодная оценка SREP стала важным этапом развития риск-ориентированного банковского надзора и позволила получить более глубокое представление о состоянии банковского сектора Казахстана. В рамках SREP проведен детальный анализ деятельности банков, включая уровень развития корпоративного управления, внутреннего контроля и систем управления рисками.</p>
+<p>По итогам надзорного цикла Агентством применена надзорная надбавка к капиталу в диапазоне от 0 до 4,5%. Решение о ее применении было принято в декабре 2025 года Комитетом по политике пруденциального регулирования с участием представителей Агентства и Национального банка. Все банки сохранили достаточный запас капитала и соблюдают минимальные нормативные требования с учетом надзорной надбавки.</p>
+<p>Настоящий <a href="https://www.gov.kz/memleket/entities/ardfm/documents/details/1010191?lang=ru">отчет</a> по итогам SREP помогает лучше понять текущие тенденции и риски в банковской системе. Накопленный опыт стал основой для ключевых выводов и рекомендаций, направленных на совершенствование бизнес-процессов и повышение устойчивости сектора.</p>
+<p>&nbsp;</p>
+<p><strong>Управление внешних коммуникаций</strong></p>
+<p><a href="mailto:press@finreg.kz"><strong>press@finreg.kz</strong></a></p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],["$","img",null,{"src":"/ardfm/uploads/2026/5/13/aa1e848873e5b539cdbae65ba0939f80_original.133191.jpeg","alt":"","className":"w-full max-h-96 object-cover rounded-xl mb-6","loading":"lazy"}],["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Агентство завершило очередной цикл риск-ориентированного надзора в банковском секторе"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"13 мая 2026 г."}],"$undefined",["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

@@ -1,0 +1,19 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:T9a4,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>По случаю празднования Дня финансиста Агентство РК по регулированию и развитию финансового рынка отметило персональный вклад отдельных сотрудников финансовых организаций за тесное сотрудничество с регулятором и Национальным банком в реализации совместных проектов и инициатив в этом году:</p>
+<p>- 11 сотрудников коммерческих банков отмечены благодарностью Агентства &laquo;За значительный вклад в развитие и повышение устойчивости финансового сектора страны&raquo;;</p>
+<p>- 17 сотрудников банков второго уровня получат благодарность Агентства &laquo;За участие в оценке качества активов банков, которая в дальнейшем будет способствовать значительному повышению прозрачности банковского сектора Казахстана&raquo;;</p>
+<p>- 7 сотрудников страховых компаний отмечены &laquo;За вклад в разработку законопроекта о развитии страхового рынка, который повысит сберегательные инвестиционные возможности для населения&raquo;;</p>
+<p>- 4 сотрудника фондового рынка получат благодарность Агентства &laquo;За вклад в разработку законопроектов о развитии рынка ценных бумаг, который будет способствовать привлечению инвестиций в реальный сектор экономики&raquo;;</p>
+<p>- 8 сотрудников Ассоциации финансистов Казахстана отмечены Агентством за активное взаимодействие и координацию при реализации антикризисных мер поддержки населения и бизнеса.</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],"$undefined",["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"В преддверии Дня национальной валюты АРРФР отметило сотрудников финсектора"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"12 ноября 2020 г."}],null,["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

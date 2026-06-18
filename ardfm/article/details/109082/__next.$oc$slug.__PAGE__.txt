@@ -1,0 +1,19 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:T9d6,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>В Казахстане стрессовые активы оценивается в 6% от активов банков или Т2,5 трлн, сообщило агентство по регулированию и развитию финансового рынка (АРРФР).</p>
+<p>&laquo;На сегодня объем стрессовых активов оценивается в 6% от активов банковского сектора &ndash; Т2,5 трлн, что является привлекательным для вхождения на рынок новых потенциальных инвесторов&raquo;, - говорится в сообщении, распространенном АРРФР в понедельник.</p>
+<p>Согласно информации, объем стрессовых активов не угрожает финансовой стабильности банков. Для вовлечения стрессовых активов в экономический оборот, АРРФР установило предельные сроки нахождения стрессовых активов на балансах банков &ndash; не более трех лет и их &laquo;дочек&raquo; по управлению стрессовыми активами &ndash; не более пяти лет, создало благоприятный налоговый режим для покупателей проблемных кредитов. В июле 2022 года принят закон, предусматривающий расширение списка покупателей стрессовых активов путем включения частных инвесторов, в том числе нерезидентов.</p>
+<p>Дополнительно требуется формирование полноценной инфраструктуры для рынка стрессовых активов: построение площадки для их свободной купли-продажи и обеспечение прозрачности информации для всех участников рынка, поэтому АРРФР прорабатывает вопрос создания единой цифровой платформы купли-продажи стрессовых активов.</p>
+<p>Источник: КазТАГ</p>
+<p>&nbsp;</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Статьи"}]]}],null,["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"В Т2,5 трлн оценили размеры стрессовых активов в Казахстане"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"10 октября 2022 г."}],["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

@@ -1,0 +1,21 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Te69,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Глава АРРФР отметила, что в 2024 году для высвобождения ликвидности банков были установлены пониженные значения коэффициента ликвидности на уровне 0,9 при нормативе 1, что позволило высвободить ликвидность банков на 1,6 трлн тенге. С учетом принятых мер из общего объема ликвидных активов в размере 19,2 трлн тенге свободный запас ликвидности составляет порядка 6,0 трлн<strong>&nbsp;</strong>тенге. Таким образом, банки обладают высоким запасом ликвидности, который может быть направлен на кредитование экономики.</p>
+<p>Для расширения кредитования бизнеса необходимо наличие стабильной базы фондирования. В структуре фондирования банков основную долю занимают вклады клиентов, которые составляют 80% от обязательств. Для поддержки кредитования бизнеса в 2024 году было установлено пониженное значение коэффициента фондирования 0,9 при норме 1, что позволяет банкам расширить ресурсную базу для кредитования.</p>
+<p>В 2024 году АРРФР совместно с Нацбанком разработали и приняли механизм долгосрочного фондирования банков для возможности кредитования долгосрочных проектов заемщиков. Средства выделяются через выпуск облигаций в тенге на 7 лет. Объем финансирования &mdash; 500 млрд тенге, из которых на 72 проекта уже выделено 200 млрд тенге.</p>
+<p>Особое внимание уделяется малому и среднему бизнесу. Снижено до 50% риск-взвешивание займов по отношению к капиталу при стандарте в 100%. Это позволило высвободить более 1,5 трлн тенге для выдачи новых займов и до 500 млн тенге введен упрощенный порядок анализа кредитоспособности. Также смягчены требования по сверке финансовой и налоговой отчетности заемщика.</p>
+<p>В целях развития беззалогового кредитования введена цифровизация процесса кредитования, интегрирована информационная система банков с 52 государственными секторами и в 2025 году еще присоединится 19.</p>
+<p>В результате всех принятых мер объем беззалоговых кредитов бизнесу увеличился за 2024 год на 35% до 3,7 трлн тенге, что составляет 21% от общего объема кредитов бизнесу.</p>
+<p>&nbsp;</p>
+<p>Источник:&nbsp; Bizmedia.kz</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Статьи"}]]}],null,["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Планируется расширение кредитования банками бизнеса"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"5 марта 2025 г."}],["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

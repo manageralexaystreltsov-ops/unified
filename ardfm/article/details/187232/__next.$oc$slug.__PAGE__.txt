@@ -1,0 +1,28 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:T98b,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Заместитель председателя Агентства по регулированию и развитию финансового рынка (АРРФР) Олжас Кизатов ответил на предложение депутатов о полном запрете выдачи казахстанцам онлайн-кредитов, передает корреспондент&nbsp;<a href="https://tengrinews.kz/" target="_blank" rel="noopener">Tengrinews.kz</a>.</p>
+<div class="content_main_inner">
+<div class="content_main_share" data-id="554109" data-type="news"><span style="color: #3b4256; font-size: 20px;">Как заявил Кизатов, данный вопрос необходимо тщательно прорабатывать.</span></div>
+<div class="content_main_text">
+<blockquote>
+<p>"Я знаю, что идут такие депутатские инициативы относительно введения запрета на онлайн-кредитование, выдачу онлайн-кредитов. Я думаю, что этот вопрос надо очень тщательно взвешивать, прорабатывать, потому что мы сейчас живем в эпоху цифровизации. Все финансовые институты полностью свои продукты переводят в цифровой формат", - ответил зампред АРРФР.</p>
+</blockquote>
+<p>По его мнению, полная отмена онлайн-кредитов может привести к замедлению развития новых финансовых продуктов.</p>
+<blockquote>
+<p>"Я считаю, что к этому вопросу нужно очень тщательно, взвешенно подходить. Мы поддерживаем инициативу другой группы депутатов, которые говорят, что для минимизации мошенничества при онлайн-кредитовании нужно ввести период "охлаждения". Мы считаем, что эта норма является наиболее эффективной", - добавил Олжас Кизатов.</p>
+<p>&nbsp;</p>
+<p>Источник: Tengrinews.kz</p>
+</blockquote>
+</div>
+</div>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Статьи"}]]}],null,["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Могут ли в Казахстане запретить выдачу онлайн-кредитов, ответили в АРРФР"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"19 ноября 2024 г."}],["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

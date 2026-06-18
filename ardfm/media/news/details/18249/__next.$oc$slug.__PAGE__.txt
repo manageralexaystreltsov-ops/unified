@@ -1,0 +1,21 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Ta7e,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Агентством по регулированию и развитию финансового рынка разработан проект постановления Правления Агентства <strong>&laquo;Об утверждении Порядка функционирования цифровой платформы коллективного урегулирования задолженности заемщиков &ndash; физических лиц по договорам потребительского банковского займа и договорам о предоставлении потребительского микрокредита, не обеспеченного залогом имущества&raquo;.</strong></p>
+<p>Проект постановления определяет порядок функционирования цифровой платформы для коллективного урегулирования задолженности физических лиц по беззалоговым займам.</p>
+<p>Платформа призвана обеспечить взаимодействие заемщиков, кредиторов и иных участников, автоматизацию подачи и рассмотрения заявок, формирование графиков платежей и подписание электронных документов.</p>
+<p>Кроме того, проектом постановления устанавливаются требования к идентификации пользователей, защите персональных данных, информационной безопасности, интеграции с внешними системами и хранению информации. Регламентируются также роли участников, порядок доступа, мониторинг исполнения обязательств и обеспечение бесперебойной работы платформы.</p>
+<p>С текстом проекта постановления можно ознакомиться на интернет-портале &laquo;Открытые НПА&raquo; и на&nbsp;официальном <a href="https://www.gov.kz/memleket/entities/ardfm/documents/details/1012399?lang=ru">сайте &nbsp;Агентства</a>.</p>
+<p>&nbsp;</p>
+<p><strong>Управление внешних коммуникаций </strong></p>
+<p><a href="mailto:press@finreg.kz"><strong>press@finreg.kz</strong></a></p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],["$","img",null,{"src":"/ardfm/uploads/2026/5/20/9d9563e5212ef5fd4a29f8d11cf9d57f_original.1879812.png","alt":"","className":"w-full max-h-96 object-cover rounded-xl mb-6","loading":"lazy"}],["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Об утверждении Порядка функционирования цифровой платформы для коллективного урегулирования задолженности"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"20 мая 2026 г."}],"$undefined",["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

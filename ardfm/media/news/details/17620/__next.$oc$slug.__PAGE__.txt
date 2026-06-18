@@ -1,0 +1,20 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Tb05,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Правлением Агентства по регулированию и развитию финансового рынка 31 марта 2026 года, принято Постановление №33 <strong>&laquo;Об&nbsp;&nbsp; утверждении&nbsp;&nbsp; Требований&nbsp;&nbsp; к&nbsp;&nbsp; руководителю&nbsp;&nbsp; и&nbsp;&nbsp; членам&nbsp;&nbsp; совета по&nbsp;&nbsp; принципам&nbsp;&nbsp; исламского финансирования&nbsp;&nbsp; в&nbsp;&nbsp; банке&nbsp;&nbsp; с&nbsp;&nbsp; универсальной&nbsp;&nbsp; банковской&nbsp;&nbsp; лицензией, осуществляющем&nbsp;&nbsp; исламские банковские операции, исламском банке&raquo;</strong><strong>.</strong></p>
+<p>Проект разработан в соответствии с пунктом 3 статьи 36 Закона Республики Казахстан &laquo;О банках и банковской деятельности в Республике Казахстан&raquo; и в реализацию пункта 38 перечня правовых актов к распоряжению Премьер-Министра Республики Казахстан №18-р от 16 февраля 2026 года &laquo;О мерах по реализации законов Республики Казахстан от &laquo;16&raquo; января 2026 года &laquo;О банках и банковской деятельности в Республике Казахстан&raquo; и &laquo;О внесении изменений и дополнений в некоторые законодательные акты Республики Казахстан по вопросам регулирования и развития финансового рынка, связи и банкротства&raquo;.</p>
+<p>Постановлением устанавливается требования к руководителям и членам совета по принципам исламского финансирования в банке с универсальной банковской лицензией, осуществляющем исламские банковские операции, исламском банке.</p>
+<p>С полным текстом документа можно ознакомиться на <a href="https://www.gov.kz/memleket/entities/ardfm/documents/details/993690?lang=ru">сайте Агентства</a>.</p>
+<p>&nbsp;</p>
+<p><strong>Управление внешних коммуникаций</strong></p>
+<p><a href="mailto:press@finreg.kz"><strong>press@finreg.kz</strong></a></p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],["$","img",null,{"src":"/ardfm/uploads/2026/4/8/d79718012178b3e8e5011f7bd73ffcf3_original.3357574.jpg","alt":"","className":"w-full max-h-96 object-cover rounded-xl mb-6","loading":"lazy"}],["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"О требованиях к руководителю и членам совета по принципам исламского финансирования"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"8 апреля 2026 г."}],"$undefined",["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

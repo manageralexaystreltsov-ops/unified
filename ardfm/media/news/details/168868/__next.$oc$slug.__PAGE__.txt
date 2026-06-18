@@ -1,0 +1,29 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Tb6a,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<ol>
+<li>Кирушко В. &ndash; Заместитель Председателя Правления &ndash; Член Правления АО &laquo;ForteBank&raquo; (протокол № 3/БВУ/Т от 26.01.2021г.);</li>
+<li>Накисбеков Е.Н. &ndash; Заместитель Председателя Правления &ndash; Член Правления ДБ АО &laquo;Cбербанк&raquo; (протокол № 4/БВУ/Т от 27.01.2021г.);</li>
+<li>Омарходжаев А.С. &ndash; Член Совета Директоров АО &laquo;Отбасы Банк&raquo; (протокол № 5/БВУ/П от 02.02.2021г.);</li>
+<li>Распекова Э.С. &ndash; Заместитель Председателя Правления &ndash; Член Правления АО &laquo;Отбасы Банк&raquo; (протокол № 6/БВУ/Т от 15.02.2021г.);</li>
+<li>Нурумбет Ш.М. &ndash; Заместитель Председателя Правления &ndash; Член Правления АО &laquo;ForteBank&raquo; (протокол № 7/БВУ/П от 19.02.2021г.);</li>
+<li>Макетаев Н.А. &ndash; и.о Главного бухгалтера АО &laquo;АТФБанк&raquo; (протокол № 8/БВУ/П от 22.02.2021г.);</li>
+<li>Шигео Катсу &ndash; Председатель Совета Директоров АО &laquo;АТФБанк&raquo; (протокол № 9/БВУ/П от 22.02.2021г.);</li>
+<li>Азбеков Ж.К. - Член Совета Директоров &ndash; независимый директор АО &laquo;АТФБанк&raquo; (протокол № 10/БВУ/П от 24.02.2021г.);</li>
+<li>Кайып А.Т. - Член Совета Директоров АО &laquo;АТФБанк&raquo; (протокол № 11/БВУ/П от 24.02.2021г.);</li>
+<li>Хамидуллин А.Е. - Заместитель Председателя Правления &ndash; Член Правления АО &laquo;АТФБанк&raquo; (протокол № 12/БВУ/П от 24.02.2021г.);</li>
+<li>Шайхысламов М.Б. - Заместитель Председателя Правления &ndash; Член Правления АО &laquo;АТФБанк&raquo; (протокол № 13/БВУ/П от 24.02.2021г.);</li>
+<li>Ахметова Г.А. &ndash; и.о. Председателя Правления АО &laquo;Фридом Финанс Казахстан&raquo; (протокол № 16/БВУ/П от 24.02.2021г.);</li>
+<li>Пан Е. В. - Член Совета Директоров АО &laquo;АТФБанк&raquo; (протокол № 18/БВУ/П от 26.02.2021г.);</li>
+<li>Сайлыбаев М.Б. - Член Правления АО &laquo;АТФБанк&raquo; (протокол № 19/БВУ/П от 26.02.2021г.).</li>
+</ol>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],"$undefined",["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Агентством согласованы руководящие работники БВУ"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"3 марта 2021 г."}],null,["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

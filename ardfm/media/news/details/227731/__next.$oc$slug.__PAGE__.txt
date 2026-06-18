@@ -1,0 +1,29 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+9:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+a:"$Sreact.suspense"
+4:T12ec,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p align="justify">Агентство Республики Казахстан по регулированию и развитию финансового рынка (далее - Агентство) присоединилось к сети устойчивого банкинга Sustainable Banking Network (SBN).</p>
+<p align="justify">SBN является объединением финансовых регуляторов и банковских ассоциаций. В SBN входят развивающиеся страны, приверженные продвижению устойчивого финансирования в соответствии с международной практикой. SBN способствует обучению своих членов и поддерживает их в разработке политик и смежных инициатив по созданию драйверов для устойчивого финансирования в данных странах.</p>
+<p align="justify">Агентство было учреждено Указом&nbsp;Президента Республики Казахстан, и функционирует c 1 января 2020 года.</p>
+<p align="justify">Агентство является государственным органом, обеспечивающим надлежащий уровень защиты прав и законных интересов потребителей финансовых услуг, содействующим обеспечению стабильности финансовой системы и развитию финансового рынка, осуществляющим государственное регулирование, контроль и надзор финансового рынка и финансовых организаций, а также иных лиц в пределах компетенции.</p>
+<p align="justify">Агентство определено правопреемником прав и обязательств Национального Банка Республики Казахстан в соответствии с передаваемыми функциями и полномочиями.</p>
+<p align="justify">Как регулятор, Агентство стремится продвигать финансовый сектор к устойчивости и поддерживать цели, установленные SBN. SBN и IFC, входящие в Группу Всемирного банка, будут продолжать поддерживать Казахстан и Агентство посредством обмена знаниями и взаимодействием в рамках мероприятий по наращиванию потенциала.</p>
+<blockquote>
+<p align="justify">&laquo;Мы рады приветствовать Агентство в рядах SBN. Это важный шаг для финансового сектора Казахстана в направлении устойчивого развития, в частности, путем улучшения управления экологическими, социальными и управленческими рисками (ESG), включая климатические риски. Члены SBN привержены продвижению своих финансовых секторов к устойчивому развитию, преследуя две цели: улучшение управления рисками ESG (включая раскрытие информации о климатических рисках), и увеличение притока капитала в деятельность с положительным социальным и экологическим воздействием&raquo;, - отметила Екатерина Бенджамин, руководитель Представительства IFC в Казахстане.&nbsp;</p>
+</blockquote>
+<p align="justify">SBN - это платформа для обмена знаниями и наращивания потенциала, которая облегчает мобилизацию практической поддержки членов для разработки и осуществления национальных инициатив в области устойчивого финасирования и улучшение управления экологическими, социальными и управленческими рисками, отметили в Агентстве.</p>
+<p align="justify">&nbsp;</p>
+<p align="justify">&nbsp;</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],"$undefined",["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Агентство присоединилось к сети устойчивого банкинга SBN"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"9 июля 2021 г."}],null,["$","$L3",null,{"html":"$4"}]]}],["$L5","$L6","$L7"],"$L8"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+5:["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}]
+6:["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}]
+7:["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]
+8:["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]
+b:null

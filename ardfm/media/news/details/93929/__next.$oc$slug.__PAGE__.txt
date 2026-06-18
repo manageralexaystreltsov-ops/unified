@@ -1,0 +1,22 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:T6b9,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p><strong>Агентством Республики Казахстан по регулированию и развитию финансового рынка были согласованы следующие руководящие работники банков второго уровня:</strong></p>
+<ol>
+<li>Аюпова С.Я. &ndash; Член совета директоров &ndash; независимый директор АО ДБ &laquo;Альфа-Банк&raquo; (протокол № 38/БВУ/Т от 27.07.2020г.).</li>
+<li>Аракелян Г.Г. &ndash; Заместитель Председателя Правления &ndash; член Правления ДБ АО &laquo;Сбербанк&raquo; (протокол № 39/БВУ/Т от 03.08.2020г.).</li>
+<li>Сарсебеков Н.Ж. &ndash; Заместитель Председателя Правления &ndash; член Правления АО &laquo;ForteBank&raquo; (протокол № 41/БВУ/Т от 06.08.2020г.).</li>
+<li>Сейпульник Е.В. &ndash; Член совета директоров &ndash; независимый директор АО &laquo;Tengri Bank&raquo; (протокол № 42/БВУ/Т от 07.08.2020г.).</li>
+<li>Шривастава Арун &ndash; Член совета директоров &ndash; независимый директор АО &laquo;Tengri Bank&raquo; (протокол № 43/БВУ/П от 12.08.2020г.).</li>
+<li>Нурмагамбетова А.А. &ndash; и.о. Управляющего директора АО &laquo;АТФБанк&raquo; (протокол № 44/БВУ/Т от 19.08.2020г.).</li>
+</ol>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],"$undefined",["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Агентством согласованы руководящие работники банков второго уровня"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"1 сентября 2020 г."}],null,["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

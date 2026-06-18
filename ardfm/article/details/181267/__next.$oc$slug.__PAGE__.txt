@@ -1,0 +1,29 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+9:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+a:"$Sreact.suspense"
+4:T11ec,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p><strong>В Казахстане начали работать над новым законом о банках. Об этом сообщил зампредседателя АРРФР Олжас Кизатов, передает<span>&nbsp;</span></strong><a href="https://lsm.kz/" target="_blank" rel="noopener"><strong>LS</strong></a><strong>.</strong></p>
+<p>В ходе саммита Moody's в Алматы представитель Агентства по регулированию и развитию финрынка рассказал о том, какие изменения будут вносить.&nbsp;</p>
+<p>"Мы определенную работу в этом направлении уже начали. Было поручение главы государства, чтобы новый закон был с акцентом на регулирование цифровых технологий и цифровизации банковского бизнеса. Здесь мы рассматриваем возможность увеличения участия фининститутов в капитале финтех-компаний. Также хотим расширить банкам некоторые операции", &ndash; отметил он.</p>
+<p>Кизатов напомнил, что обсуждается и возможность предоставления доступа универсальным БВУ по оказыванию услуг в рамках "исламских окон".</p>
+<p>"Также агентство рассматривает вопрос введения базовой и универсальной лицензий. Они предполагают, что степень регулирования пруденциальных нормативов будет устанавливаться в зависимости от вида лицензии. То есть более высокая степень надзора будет осуществляться в отношении банков с универсальной лицензией. Есть определенный опыт, в том числе у России и других стран, который мы сейчас изучаем", &ndash; добавил зампредседателя агентства.</p>
+<p>По его информации, встреча с банковским сообществом по поводу нового закона о БВУ уже состоялась.&nbsp;</p>
+<p>"Поскольку они непосредственно работают на местах, то мы дали возможность фининститутам озвучить свои предложения в части того, каким образом необходимо разработать новый документ. В целом агентство открыто для предложений от банков и рейтинговых организаций", &ndash; резюмировал Кизатов.</p>
+<p>Напомним, что действующий Закон&nbsp;"О банках и банковской деятельности в РК" был принят еще в 1995 году. За эти годы&nbsp;в него неоднократно вносили изменения и дополнения.</p>
+<p>На эту ситуацию обратил внимание президент<span>&nbsp;</span><strong>Касым-Жомарт Токаев</strong><span>&nbsp;</span>и<span>&nbsp;</span><a href="https://lsm.kz/kazahstanu-nuzhen-novyj-zakon-o-bankah--tokaev">поручил</a><span>&nbsp;</span>разработать новый документ с учетом развития финтех-сектора.</p>
+<p>Между тем известный юрист<span>&nbsp;</span><strong>Даулет Абжанов</strong><span>&nbsp;</span><a href="https://lsm.kz/beznadezhno-ustarel--ekspert-o-dejstvuyushem-zakone-o-bankah">рассказал</a><span>&nbsp;</span>LS о том, что основная проблема нынешнего закона в том, что он не в полной мере учитывает развитие современного банкинга. На его взгляд, обновленный документ должен разрешить БВУ расширять собственную экосистему.</p>
+<p>&nbsp;</p>
+<p>Источник: LSM.kz</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Статьи"}]]}],null,["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Новый закон о банках: какие изменения готовит АРРФР"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"17 сентября 2024 г."}],["$","$L3",null,{"html":"$4"}]]}],["$L5","$L6","$L7"],"$L8"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+5:["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}]
+6:["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}]
+7:["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]
+8:["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]
+b:null

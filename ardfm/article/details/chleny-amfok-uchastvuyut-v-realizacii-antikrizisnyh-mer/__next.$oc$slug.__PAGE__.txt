@@ -1,0 +1,25 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Tf75,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p align="justify">С учетом социально-ориентированного характера деятельности микрофинансовых организаций, направленной на финансовую поддержку субъектов малого и среднего бизнеса, борьбы с бедностью и развитие предпринимательской инициативы граждан, микрофинансовые организации, входящие в состав Ассоциации, поддерживают разработку Правительством и Агентством по регулированию и развитию финансового рынка комплекс мер по обеспечению стабильности финансовой системы и защиты прав потребителей финансовых услуг.</p>
+<p align="justify">&nbsp;</p>
+<p align="justify">В связи с этим, МФО готовы оказать следующую поддержку заемщикам:</p>
+<p align="justify">&nbsp;</p>
+<ol align="justify">
+<li>На период действия чрезвычайного положения в РК не начислять штрафы и пени по просрочке платежей, возникшей у заемщиков в результате ухудшения финансового положения, связанного с чрезвычайным положением в Казахстане. Данная мера распространяется на заемщиков МФО, вышедших на просрочку позднее 17 марта 2020 г. &nbsp;</li>
+<li>После принятия и вступления в силу соответствующих поправок в законодательство РК на период чрезвычайного положения в РК прекратить начисление процентного вознаграждения по беззалоговым потребительским займам физических лиц, по которым просрочка платежа составляет свыше 90 дней.</li>
+<li>Для индивидуальных предпринимателей и субъектов малого и среднего бизнеса, финансовое состояние которых ухудшилось в результате введения ограничений, связанных с чрезвычайным положением в Казахстане, в индивидуальном порядке будет рассмотрена возможность предоставления отсрочки по исполнению обязательств и иных индивидуальных мер по кредитам на срок до 90 дней и пересмотра графика погашения задолженности.</li>
+</ol>
+<p align="justify">Обязательным условием предоставления мер поддержки бизнеса является отсутствие просроченной задолженности у заемщика до 17 марта 2020 г.</p>
+<p align="justify">&nbsp; Отдельные условия будут определяться каждой МФО индивидуально.</p>
+<p align="justify">Готовность к поддержке антикризисных мер выразили исключительно члены АМФОК, доля которых на рынке микрофинансовых услуг составляет 90%. Список членов Ассоциации Вы можете найти на сайте: <strong>www.amfok.kz.</strong>&nbsp;&nbsp;</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Статьи"}]]}],["$","img",null,{"src":"/ardfm/uploads/2020/4/24/69cb7180f726bab8272485f02e0796f3_original.4756.jpg","alt":"","className":"w-full max-h-96 object-cover rounded-xl mb-6","loading":"lazy"}],["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Члены АМФОК участвуют в реализации антикризисных мер"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"19 марта 2020 г."}],["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

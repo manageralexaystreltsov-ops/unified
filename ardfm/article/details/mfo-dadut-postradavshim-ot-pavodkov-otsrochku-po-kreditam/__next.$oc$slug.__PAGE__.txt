@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:T106c,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<div class="row">
+<p>МФО, так же как и коммерческие банки, предоставят отсрочку по кредитным выплатам пострадавшим от паводков казахстанцам. Об этом <a href="http://www.kapital.kz" target="_blank" rel="nofollow noopener">центр деловой информации Kapital.kz</a> сообщает со ссылкой на пресс-службу Агентства РК по регулированию и развитию финансового рынка.&nbsp;&nbsp;</p>
+</div>
+<div class="row">
+<p>&laquo;В рамках поручения Главы государства Токаева К.К. об оказании помощи пострадавшим от паводков в&nbsp;12&nbsp;регионах, Агентством по регулированию и развитию финансового рынка совместно с банками и микрофинансовыми организациями реализуются мероприятия по поддержке пострадавших граждан, субъектов малого и среднего бизнеса&raquo;, - говорится в сообщении регулятора.</p>
+</div>
+<div class="row">
+<p>В рамках оказания помощи пострадавшим заемщикам банками и МФО реализуются следующие меры:</p>
+</div>
+<ol class="longrid__list">
+<li>всем гражданам, отнесенным к категории пострадавших от паводков согласно спискам местных исполнительных органов, будет предоставлена автоматическая отсрочка платежей по кредитам&nbsp;на срок 3 месяца&nbsp;с 1 апреля по 30 июня 2024 года;</li>
+<li>по кредитам пострадавших граждан&nbsp;не будут начисляться&nbsp;штрафы и пени за просрочку платежей, возникшую в связи с влиянием последствий паводков;</li>
+<li>всем пострадавшим индивидуальным предпринимателям, а также субъектам малого и среднего бизнеса, для которых паводки повлеки нарушение хозяйственной деятельности будет предоставлена&nbsp;отсрочка платежей по кредитам с учетом поданного ими заявления.</li>
+</ol>
+<div class="row">
+<p>&laquo;Банками и МФО будет проведен индивидуальный анализ каждого пострадавшего заемщика для оценки влияния ущерба от стихии, нанесенного имуществу и личному хозяйству, доходам и финансовому положению заемщиков, на основе которого будут определены дополнительные меры персональной поддержки по кредитам&raquo;, - сообщает АРРФР.</p>
+</div>
+<div class="row">
+<p>Для информирования пострадавших граждан и предпринимателей о мерах помощи заемщикам на официальных сайтах и аккаунтах кредитных организаций в социальных сетях публикуются алгоритмы подачи заявлений и порядок проведения реструктуризации кредитов. Для облегчения процесса взаимодействия с заемщиками банками и МФО реализуется сервис дистанционной подачи заявлений пострадавшими заемщиками.</p>
+</div>
+<p><br />Источник: Kapital.kz</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Статьи"}]]}],null,["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"МФО дадут пострадавшим от паводков отсрочку по кредитам"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"2 апреля 2024 г."}],["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

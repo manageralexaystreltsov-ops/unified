@@ -1,0 +1,22 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:T609,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<ol>
+<li>Искакова Л.Т. &ndash; Директор Департамента учета операций АО &laquo;SkyBridge Invest&raquo; (протокол № 12/РЦБ от 13.04.2021);</li>
+<li>Туменбаева Б.Т. &ndash; член Совета директоров АО &laquo;Инвестиционный Финансовый Дом &laquo;YURTA&raquo; (протокол № 13/РЦБ от 29.04.2021);</li>
+<li>Наурызбаев А.Р. &ndash; Директор Департамента торговых операций АО &laquo;Сентрас Секьюритиз&raquo; (протокол № 14/РЦБ/Т от 05.05.2021);</li>
+<li>Салимов Т.Р. &ndash; и.о. Председателя Правления АО &laquo;Halyk Global Markets&raquo; (протокол № 15/РЦБ от 12.05.2021);</li>
+<li>Рахимбаев Н.М. &ndash; Заместитель Председателя Правления &ndash; член Правления АО &laquo;ForteFinance&raquo; (протокол № 16/РЦБ от 25.05.2021);</li>
+<li>Крючков М.В. &ndash; член Правления АО &laquo;Tengri Partners Investment Banking (Kazakhstan)&raquo; (протокол № 17/РЦБ/Т от 26.05.2021);</li>
+<li>Мухамеджанов А.Н. - Председатель Правления АО &laquo;Центральный депозитарий ценных бумаг&raquo; (протокол № 18/РЦБ от 26.05.2021).</li>
+</ol>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],"$undefined",["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Агентством согласованы руководящие работники рынка ценных бумаг"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"2 июня 2021 г."}],null,["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

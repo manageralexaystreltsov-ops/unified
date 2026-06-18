@@ -1,0 +1,23 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:T7c7,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p><strong>Агентством &nbsp;Республики Казахстан по регулированию и развитию финансового рынка были согласованы следующие руководящие работники банков второго уровня:</strong></p>
+<ol>
+<li>Кенжеханов М.Т. &ndash; Заместитель Председателя Правления &ndash; член Правления АО &laquo;Банк ЦентрКредит&raquo; (протокол № 25/БВУ/Т от 25.05.2020г.);</li>
+<li>Мангитов А.А. &ndash; Заместитель Председателя Правления &ndash; член Правления ДО АО &laquo;Банк ВТБ&raquo; (Казахстан) (протокол № 26/БВУ/Т от 01.06.2020г.);</li>
+<li>Абсаттарова Р.К. &ndash; и.о. Главного Бухгалтера АО &laquo;Жилстройсбербанк Казахстана&raquo; (протокол № 27/БВУ/Т от 05.06.2020г.);</li>
+<li>Сулейменов К.Ш. &ndash; Член Совета Директоров &ndash; Независимый директор АО ДБ &laquo;Альфа-Банк&raquo; (протокол № 28/БВУ/П от 06.2020г.);</li>
+<li>Тенизов Р.Б. &ndash; Заместитель Председателя Правления &ndash; член Правления АО &laquo;Банк ЦентрКредит&raquo; (протокол № 29/БВУ/Т от 12.06.2020г.);</li>
+<li>Левин С.В. &ndash; Главный Бухгалтер АО &laquo;ForteBank&raquo; (протокол № 30/БВУ/П от 26.06.2020г.);</li>
+<li>Садырбеков Г.А. &ndash; Заместитель Председателя Правления &ndash; член Правления АО &laquo;Tengri Bank&raquo; (протокол № 31/БВУ/П от 29.06.2020г.).</li>
+</ol>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],"$undefined",["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Агентством  Республики Казахстан по регулированию и развитию финансового рынка согласованы руководящие работники банков второго уровня"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"1 июля 2020 г."}],null,["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

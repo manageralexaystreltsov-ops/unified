@@ -1,0 +1,18 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Tc49,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p align="justify">В целях поддержки субъектов малого и среднего предпринимательства, финансовое состояние которых ухудшилось в период чрезвычайного положения <br />и карантина, реализации планов по восстановлению экономики Агентством утвержден порядок предоставления дополнительных мер поддержки субъектам малого и среднего предпринимательства (МСП).</p>
+<p align="justify">Порядок предоставления мер поддержки субъектам МСП распространяется на банки второго уровня, организации, осуществляющие отдельные виды банковских операций, организации, осуществляющие микрофинансовую деятельность, в том числе юридические лица, ранее являвшиеся указанными организациями (далее &ndash; кредитные организации).</p>
+<p align="justify">Кредитная организация в индивидуальном порядке будет оценивать финансовое состояние, влияние чрезвычайного положения и карантина на предпринимательскую деятельность и перспективы восстановления финансового состояния субъекта МСП.</p>
+<p align="justify">&nbsp;При наличии объективных причин ухудшения финансового состояния субъектов МСП кредитными организациями будут предложены меры поддержки в виде рефинансирования банковского займа и микрокредита по льготным условиям в рамках государственных программ поддержки субъектов предпринимательства и (или) предоставления отсрочки платежей по указанным договорам субъектов МСП на период, достаточный для восстановления финансового состояния и платежеспособности субъекта МСП.</p>
+<p align="justify">Поддержка будет осуществляться кредитной организацией на основании заявления <span>субъекта МСП и</span> документов, подтверждающих ухудшение финансового состояния субъекта МСП, поданных в кредитную организацию с 16 июня по 15 сентября 2020 года.</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],"$undefined",["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Порядок предоставления дополнительных мер поддержки субъектов МСП"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"15 июня 2020 г."}],null,["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

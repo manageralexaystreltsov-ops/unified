@@ -1,0 +1,16 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:T818,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p><b>АО &laquo;АТФБанк&raquo; (Дочерний банк акционерного общества &laquo;First Heartland Jusan Bank&raquo; прекращено действие лицензии на проведение банковских и иных операций, предусмотренных банковским законодательством Республики Казахстан, и осуществление деятельности на рынке ценных бумаг</b></p>
+<p>&nbsp;</p>
+<p>В соответствии с приказом первого заместителя Председателя Агентства Республики Казахстан по регулированию и развитию финансового рынка (далее &ndash; Агентство) &laquo;О прекращении действия лицензии на проведение банковских и иных операций, предусмотренных банковским законодательством Республики Казахстан, и осуществление деятельности на рынке ценных бумаг, выданной Акционерному обществу &laquo;АТФБанк&raquo; (Дочерний банк Акционерного общества &laquo;First Heartland Jusan Bank&raquo;)&raquo; № 307 от 05.10.2021г. прекращено действие лицензии, выданной АО &laquo;АТФБанк&raquo; (Дочерний банк акционерного общества &laquo;First Heartland Jusan Bank&raquo;) на проведение банковских и иных операций, предусмотренных банковским законодательством Республики Казахстан, и осуществление деятельности на рынке ценных бумаг, в связи с добровольным возвратом.</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],"$undefined",["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"АО «АТФБанк» (Дочерний банк акционерного общества «First Heartland Jusan Bank») прекращено действие лицензии"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"5 октября 2021 г."}],null,["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

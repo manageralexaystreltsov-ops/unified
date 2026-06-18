@@ -1,0 +1,22 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:T7fc,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p align="center"><strong>О правилах </strong><strong>осуществления деятельности саморегулируемой организации в сфере микрофинансовой и&nbsp;</strong><strong>коллекторской деятельности</strong></p>
+<p>&nbsp;</p>
+<p>Агентством по регулированию и развитию финансового рынка разработан проект постановления Правления Агентства <strong>&laquo;Об утверждении Правил осуществления деятельности саморегулируемой организации в сфере микрофинансовой деятельности и саморегулируемой организации в сфере коллекторской деятельности&raquo;</strong>.</p>
+<p>Проектом постановления устанавливаются требования к составлению бюджета саморегулируемой организацией в сфере микрофинансовой и коллекторской деятельности, перечень сведений о ее руководящих работниках и порядок действий при ее исключении из реестра саморегулируемых организаций.</p>
+<p>С текстом проекта постановления можно ознакомиться на интернет-портале &laquo;Открытые НПА&raquo; и на официальном <a href="https://www.gov.kz/memleket/entities/ardfm/documents/details/958135?lang=ru">интернет-ресурсе Агентства </a></p>
+<p>&nbsp;</p>
+<p><strong>Управление внешних коммуникаций</strong></p>
+<p><a href="mailto:press@finreg.kz"><strong>press@finreg.kz</strong></a></p>
+<p>&nbsp;</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],["$","img",null,{"src":"/ardfm/uploads/2026/1/21/eb6f2ec0cf5ce4311d9c98d3ffbd24ee_original.78015.jpg","alt":"","className":"w-full max-h-96 object-cover rounded-xl mb-6","loading":"lazy"}],["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"О правилах осуществления деятельности саморегулируемой организации в сфере микрофинансовой и  коллекторской деятельности"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"23 января 2026 г."}],"$undefined",["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

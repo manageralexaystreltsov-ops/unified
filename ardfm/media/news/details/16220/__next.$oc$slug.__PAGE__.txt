@@ -1,0 +1,18 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:T812,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Агентство Республики Казахстан по регулированию и развитию финансового рынка информирует о разработке проекта постановления Правления Агентства Республики Казахстан по регулированию и развитию финансового рынка <strong>&laquo;Об установлении пруденциальных нормативов для банковских конгломератов, их предельных значений и методик расчетов&raquo; </strong>(далее &ndash; Проект).</p>
+<p>Проект разработан в реализацию пунктов 2 и 3 статьи 72 Закона Республики Казахстан &laquo;О банках и банковской деятельности в Республике Казахстан&raquo; и статьи 5 Закона Республики Казахстан &laquo;О государственном регулировании, контроле и надзоре финансового рынка и финансовых организаций&raquo;.</p>
+<p>Проектом предусматривается установление пруденциальных нормативов для банковских конгломератов, их предельных значений, методик расчетов, размер капитала и лимитов.</p>
+<p>Правовых последствий с принятием Проекта не предполагается.</p>
+<p>С полным текстом Проекта можно ознакомиться на интернет-портале открытых нормативных правовых актов и на <a href="https://www.gov.kz/memleket/entities/ardfm/documents/details/956938?lang=ru">интернет-ресурсе Агентства.</a></p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],["$","img",null,{"src":"/ardfm/uploads/2026/1/22/882fe5b1283f93327f50a3ff85bc4067_original.96543.jpg","alt":"","className":"w-full max-h-96 object-cover rounded-xl mb-6","loading":"lazy"}],["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Об установлении пруденциальных нормативов для банковских конгломератов, их предельных значений и методик расчетов"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"22 января 2026 г."}],"$undefined",["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

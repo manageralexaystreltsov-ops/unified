@@ -1,0 +1,29 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+9:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+a:"$Sreact.suspense"
+4:T1313,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Агентством по регулированию и развитию финансового рынка разработан проект постановления Правления Агентства <strong>&laquo;О внесении изменений и дополнений в постановление Правления Агентства Республики Казахстан по регулированию и надзору финансового рынка и финансовых организаций от 1 марта 2010 года № 25 &laquo;Об утверждении Требований к осуществлению страховой организацией, филиалом страховой организации-нерезидента Республики Казахстан страховой деятельности, в том числе во взаимоотношениях с участниками страхового рынка, к договору поручения, заключаемому между страховой организацией и страховым агентом, и полномочиям страхового агента на осуществление посреднической деятельности на страховом рынке, а также минимальной программы обучения страховых агентов и требований к порядку проведения обучения&raquo;.</strong></p>
+<p>Документ разработан во исполнение пункта 8 статьи 11-1 Закона Республики Казахстан &laquo;О страховой деятельности&raquo;.</p>
+<p>Проект постановления направлен на повышение прозрачности деятельности при предоставлении услуг страхования и снижение рисков недобросовестных практик.</p>
+<p>Проектом постановления расширяются требования к условиям осуществления страховой деятельности при предоставлении страховых услуг потребителям, направленные на обеспечение добросовестного поведения страховых организаций, повышение прозрачности условий страховых продуктов и усиление защиты прав потребителей.</p>
+<p>Проект постановления усиливает регулирование отдельных аспектов взаимодействия страховых организаций с потребителями.</p>
+<p>Закрепляются единые требования к раскрытию информации о финансовых продуктах на всех этапах взаимодействия с потребителем, а также требования к раскрытию информации в рекламе и цифровых каналах.</p>
+<p>Одновременно вводятся новые элементы регулирования, ориентированные на развитие поведенческого надзора, включая закрепление принципов добросовестного поведения, требований к ответственному страхованию, предусматривающих предоставление на преддоговорной стадии ключевого информационного документа с основными условиями финансового продукта.</p>
+<p>Проектом также устанавливаются виды и признаки недобросовестных практик, порядок их выявления и требования к ответственным деловым практикам при взаимодействии со страхователями (выгодоприобретателями).</p>
+<p>С текстом проекта постановления можно ознакомиться на интернет-портале&nbsp;<a href="https://legalacts.egov.kz/npa/view?id=15760594"> &laquo;Открытые НПА&raquo; </a>и на <a href="https://www.gov.kz/memleket/entities/ardfm/documents/details/966384?lang=ru">сайте Агентства.&nbsp;</a></p>
+<p>&nbsp;</p>
+<p><strong>Управление внешних коммуникаций </strong></p>
+<p><a href="mailto:press@finreg.kz"><strong>press@finreg.kz</strong></a></p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],["$","img",null,{"src":"/ardfm/uploads/2025/7/8/82d442926977178150f3afb1f93c2729_original.4371838.jpg","alt":"","className":"w-full max-h-96 object-cover rounded-xl mb-6","loading":"lazy"}],["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"О требованиях к осуществлению страховой организацией страховой деятельности"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"12 февраля 2026 г."}],"$undefined",["$","$L3",null,{"html":"$4"}]]}],["$L5","$L6","$L7"],"$L8"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+5:["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}]
+6:["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}]
+7:["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]
+8:["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]
+b:null

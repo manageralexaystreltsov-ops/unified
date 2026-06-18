@@ -1,0 +1,21 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Te1e,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p align="justify"><em>Экономист Тимур Абилкасымов назначен советником Председателя Агентства РК по регулированию и развитию финансового рынка. Он будет принимать участие в вопросах, касающихся финансовой стабильности, экономико-математического моделирования, стресс-тестирования банковского сектора и др. </em></p>
+<p align="justify"><em>До назначения Тимур Абилкасымов </em>занимал должность партнера консалтинговой компании ПОО &laquo;Radius Advisory Lab&raquo;, где консультировал коммерческие банки и крупные холдинги Казахстана и Узбекистана по вопросам совершенствования систем управления рисками, корпоративного управления и внедрения стандартов МСФО. Работал в компаниях квазигосударственного сектора и БВУ, является членом Клуба молодых экспертов при Сенате Парламента РК.</p>
+<p align="justify">Тимур Абилкасымов окончил Казахстанский институт менеджмента, экономики и прогнозирования по специальностям &laquo;экономика бизнеса&raquo; и &laquo;экономика государственной политики&raquo; в 2011 году, получил степень MBA по специальности &laquo;риск-менеджмент&raquo; в Лондонской школе бизнеса и финансов. Является обладателем международного сертификата FRM (Financial Risk Manager) от Глобальной Ассоциации профессионалов по управлению рисками. Помимо прочего, Тимур Абилкасымов имеет сертификаты по операционным рискам, Базель III и Data science. Прочие должности: ранее господин Абилкасымов занимал должность члена Совета директоров АО &laquo;Казтемиртранс&raquo; и &laquo;Kazakhstan Energy Reinsurance Company&raquo;, а также работал старшим преподавателем в КазГЮУ им. М. Нарикбаева по риск-менеджменту.&nbsp; Являлся автором телеграм-канала &laquo;Risk Takers&raquo;, посвященного вопросам управления рисками, моделирования и финансового сектора.</p>
+<p align="justify">&nbsp;</p>
+<p align="justify"><strong><em>телефон Управления внешних коммуникаций: +7 727 237&nbsp;1090</em></strong></p>
+<p align="justify"><strong><em>для запросов СМИ:&nbsp; </em></strong><a href="mailto:press@finreg.kz"><strong><em>press@finreg.kz</em></strong></a></p>
+<p align="justify"><span><strong><em>GOV</em></strong></span><span><strong><em>.</em></strong></span><span><strong><em>kz</em></strong></span></p>
+<p align="justify"><span>&nbsp;</span></p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],"$undefined",["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Экономист Тимур Абилкасымов назначен советником Председателя АРРФР"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"5 мая 2021 г."}],null,["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

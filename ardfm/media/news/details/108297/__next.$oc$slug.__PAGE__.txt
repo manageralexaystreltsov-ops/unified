@@ -1,0 +1,23 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Ta54,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p align="left">Агентство РК по регулированию и развитию финансового рынка проанализировало наиболее проблемные вопросы по деятельности коллекторских агентств. Для защиты прав должников подготовлены поправки в законодательные акты, которые будут приняты <strong>в четвертом квартале 2020 года.</strong></p>
+<p align="left"><strong>Финансовый регулятор предлагает следующие меры: </strong></p>
+<ol align="left">
+<li>Ввести запрет на взаимодействие с должником с телефонных номеров, незарегистрированных за коллекторским агентством;</li>
+<li>Ввести обязательную аудио и видео фиксацию всех случаев взаимодействия с должником;</li>
+<li>Ограничить взаимодействие коллектора с третьими лицами только в целях установления местонахождения или контакта должника;</li>
+<li>Ограничить взаимодействие с работодателем должника, сотрудниками организации, в которой работает должник, только путем направления письменных почтовых уведомлений и (или) уведомлений на электронную почту.</li>
+</ol>
+<p align="left">На сегодняшний день в Казахстане действует 193 коллекторских агентств. В 2019 году рассмотрено 353 обращений с жалобами на действия вышеуказанных организаций, за восемь месяцев 2020 года Агентство рассмотрело 158 жалоб аналогичного характера.</p>
+<p align="left">Принятие вышеуказанных мер позволит защитить граждан от возможных противоправных действий со стороны работников коллекторских агентств, исключить недобросовестные действия, и повысить прозрачность их деятельности.</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],"$undefined",["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Четыре важных поправки в деятельность коллекторов подготовил финрегулятор"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"12 октября 2020 г."}],null,["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

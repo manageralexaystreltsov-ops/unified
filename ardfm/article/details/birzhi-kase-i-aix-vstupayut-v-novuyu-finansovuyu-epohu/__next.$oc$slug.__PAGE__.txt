@@ -1,0 +1,27 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Td7c,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Заместитель Председателя АРРФР Мария Хаджиева выступила на международной конференции KASE: Joining Tabadul Digital Hub,&nbsp;передает&nbsp;<a href="https://dknews.kz/" target="_blank" rel="noopener">DKnews.kz</a>.</p>
+<p>В Алматы состоялась международная конференция KASE: Joining Tabadul Digital Hub, посвященная интеграции Казахстана в глобальную цифровую финансовую экосистему. В мероприятии приняли участие представители регуляторных органов, финансовых организаций и бирж.</p>
+<p>Заместитель Председателя Агентства по регулированию и развитию финансового рынка (АРРФР) Мария Хаджиева выступила на конференции, отметив важность присоединения бирж KASE и AIX к Tabadul Digital Hub. По ее словам, это событие открывает новые перспективы для финансового рынка Казахстана, способствует росту ликвидности и создает новые инвестиционные возможности.</p>
+<blockquote class="quote">
+<p>&laquo;Это событие не только укрепляет позиции Казахстана как ведущего финансового центра региона, но и позволяет интегрировать наши рынки с международными партнерами. Мы уверены, что сотрудничество в рамках Tabadul Digital Hub станет катализатором дальнейшего развития фондового рынка и расширения доступа инвесторов к новым финансовым инструментам&raquo;&nbsp;<strong>Мария Хаджиева</strong></p>
+</blockquote>
+<p>В ходе конференции спикеры обсудили перспективы трансграничной торговли ценными бумагами, внедрение цифровых финансовых инструментов, а также использование токенизированных активов.</p>
+<p>На сегодняшний день рынок капитала Казахстана демонстрирует устойчивый рост:</p>
+<ul>
+<li>Капитализация фондового рынка достигла 63 млрд долларов (26% ВВП).</li>
+<li>Корпоративные облигации составляют 26 млрд долларов (11% ВВП).</li>
+<li>Количество розничных инвесторов превысило 3,5 млн.</li>
+</ul>
+<p>Присоединение Казахстана к Tabadul Digital Hub позволит упростить доступ к международным рынкам, увеличить объем инвестиций и повысить прозрачность финансовой инфраструктуры.<br /><br /><br />Источник: Dknews.kz<br /><br /><br /></p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Статьи"}]]}],null,["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Биржи KASE и AIX вступают в новую финансовую эпоху"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"14 февраля 2025 г."}],["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

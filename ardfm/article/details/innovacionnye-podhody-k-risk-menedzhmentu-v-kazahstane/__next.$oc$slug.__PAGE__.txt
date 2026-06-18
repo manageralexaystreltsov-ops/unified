@@ -1,0 +1,23 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+7:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+8:"$Sreact.suspense"
+4:T114c,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p><span>Агентство Республики Казахстан по регулированию и развитию финансового рынка совместно с Казахстанско-Британским техническим университетом и Государственным кредитным бюро при поддержке финансовых организаций Казахстана провели кейс-чемпионат по риск-менеджменту &laquo;KBTU Risk Management Case Competition&raquo; среди студентов и магистрантов высших учебных заведений Казахстана, передает&nbsp;</span><a href="https://dknews.kz/" target="_blank" rel="noopener">DKNews.kz.</a></p>
+<p><span>Кейс-чемпионат по риск-менеджменту прошел в формате разработки аналитического сервиса по моделированию риска дефолта заемщика и его презентации.</span></p>
+<p><span>Важным инструментом управления рисками является моделирование. Моделирование в рисках помогает не только определить и оценить потенциальные угрозы, но и предоставляет ценные инсайты для принятия обоснованных решений, способствующих минимизации потерь и оптимизации прибыли&raquo; <strong>Заместитель Председателя Агентства Олжас Кизатов.</strong></span></p>
+<p><span><strong><span class="s1">П</span><span class="s1">редставитель финрегулятора подчеркнул, что с помощью статистических и математических моделей можно анализировать большие объемы данных для выявления потенциальных корреляций и причинно-следственных связей, что способствует более точной оценке и классификации рисков.</span></strong></span></p>
+<p class="p1"><span class="s1">Агентство в своей деятельности активно использует моделирование и алгоритмы машинного обучения при оценке кредитоспособности корпоративных заемщиков, а также заемщиков-физических лиц. В частности, регулярные банковские надзорные процессы &ndash; оценка качества активов (AQR) и надзорное стресс-тестирование основаны на модельных оценках риск-метрик по активам.</span></p>
+<p class="p1"><span class="s1">Таким образом, данные банков, которые охватывают более 85% активов банковской системы, каждый год анализируются по моделям Агентства на предмет устойчивости банковской системы на текущий день, а также в рамках возможных стрессовых сценариев развития экономики. Агентство обрабатывает огромные массивы данных за несколько лет по миллионам займов и заемщиков для построения качественных и объясняемых моделей.</span></p>
+<p class="p1"><span>Мероприятие позволило участникам получить практический опыт в решении актуальной бизнес-задачи, консультации опытных риск-менеджеров страны, а также расширить их профессиональный нетворкинг и открыть новые карьерные возможности.</span></p>
+<p><span><strong><span class="s1">Источник: Dknews.kz</span></strong></span></p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Статьи"}]]}],null,["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Инновационные подходы к риск-менеджменту в Казахстане"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"12 апреля 2024 г."}],["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],"$L5"],"$L6"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+5:["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]
+6:["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]
+9:null

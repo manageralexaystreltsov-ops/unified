@@ -1,0 +1,20 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Tcea,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Агентством по регулированию и развитию финансового рынка разработан проект постановления Правления Агентства <strong>&laquo;Об утверждении Правил установления признаков контроля, признаков крупного участника банка, банковского холдинга, значительного участия в капитале организации&raquo;</strong>.</p>
+<p>Проект разработан <strong>в целях реализации</strong> положений, предусмотренных пунктом 12 статьи 9 <strong>Закона Республики Казахстан &laquo;О банках и банковской деятельности в Республике Казахстан&raquo;</strong> и подпунктом 3) статьи 3 <strong>Закона Республики Казахстан &laquo;О страховой деятельности&raquo;.</strong></p>
+<p>Проект постановления устанавливает признаки контроля при наличии которых у одного лица самостоятельно либо совместно с одним или несколькими лицами возникает возможность определять решения юридического лица или организации, не являющейся юридическим лицом.</p>
+<p>Кроме этого, документом устанавливаются случаи прямого и (или) косвенного влияния на принимаемые банком решения для целей установления признаков крупного участника и банковского холдинга. При наличии указанных признаков лицу необходимо получить письменное согласие уполномоченного органа на приобретение статуса крупного участника или банковского холдинга.</p>
+<p>Также проектом постановления устанавливаются случаи значительного участия в капитале организации для целей установления признаков значительного участия в капитале организации. При наличии такого признака банку необходимо получить разрешение уполномоченного органа на значительное участие в капитале такой организации.</p>
+<p>С полным текстом проекта постановления можно ознакомиться <a href="https://legalacts.egov.kz/npa/view?id=15751591">на интернет-портале &laquo;Открытые НПА&raquo;</a> и <a href="https://www.gov.kz/memleket/entities/ardfm/documents/details/960812?lang=ru">на сайте Агентства</a>.</p>
+<p>&nbsp;</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],["$","img",null,{"src":"/ardfm/uploads/2026/1/29/2d79c9418e7045fc3262079f9d9881d8_original.159735.jpg","alt":"","className":"w-full max-h-96 object-cover rounded-xl mb-6","loading":"lazy"}],["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Об установлении признаков контроля, крупного участника банка, банковского холдинга и значительного участия в капитале организации"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"29 января 2026 г."}],"$undefined",["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

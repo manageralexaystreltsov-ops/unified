@@ -1,0 +1,75 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+7:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+8:"$Sreact.suspense"
+4:Ta5a,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<table>
+<tbody>
+<tr>
+<td style="width: 200px;">
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=44298&amp;created_date=2026-01-01%20-%202026-01-31&amp;lang=ru">Январь</a></p>
+<p>&nbsp;</p>
+</td>
+<td style="width: 200px;">
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=44298&amp;created_date=2026-02-01%20-%202026-02-29&amp;lang=ru">Февраль</a></p>
+<p>&nbsp;</p>
+</td>
+<td style="width: 201px;">
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=44298&amp;created_date=2026-03-01%20-%202026-03-31&amp;lang=ru">Март</a></p>
+<p>&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td style="width: 200px;">
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=44298&amp;created_date=2026-04-01%20-%202026-04-30&amp;lang=ru">Апрель</a></p>
+<p>&nbsp;</p>
+</td>
+<td style="width: 200px;">
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=44298&amp;created_date=2026-05-01%20-%202026-05-31&amp;lang=ru">Май</a></p>
+<p>&nbsp;</p>
+</td>
+<td style="width: 201px;">
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=44298&amp;created_date=2026-06-01%20-%202026-06-30&amp;lang=ru">Июнь</a></p>
+<p>&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td style="width: 200px;">
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=44298&amp;created_date=2026-07-01%20-%202026-07-31&amp;lang=ru">Июль</a></p>
+<p>&nbsp;</p>
+</td>
+<td style="width: 200px;">
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=44298&amp;created_date=2026-08-01%20-%202026-08-31&amp;lang=ru">Август</a></p>
+<p>&nbsp;</p>
+</td>
+<td style="width: 201px;">
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=44298&amp;created_date=2026-09-01%20-%202026-09-30&amp;lang=ru">Сентябрь</a></p>
+<p>&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td style="width: 200px;">
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=44298&amp;created_date=2026-10-01%20-%202026-10-31&amp;lang=ru">Октябрь</a></p>
+<p>&nbsp;</p>
+</td>
+<td style="width: 200px;">
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=44298&amp;created_date=2026-11-01%20-%202026-11-30&amp;lang=ru">Ноябрь</a></p>
+<p>&nbsp;</p>
+</td>
+<td style="width: 201px;">
+<p><a href="https://www.gov.kz/memleket/entities/ardfm/documents/1?activities=44298&amp;created_date=2026-12-01%20-%202026-12-31&amp;lang=ru">Декабрь</a></p>
+<p>&nbsp;</p>
+</td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Статьи"}]]}],null,["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Информация о реализации принятых законодательных актов за 2026 год"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"30 января 2026 г."}],["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],"$L5"],"$L6"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+5:["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]
+6:["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]
+9:null

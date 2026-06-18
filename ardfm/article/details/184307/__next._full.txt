@@ -1,0 +1,126 @@
+1:"$Sreact.fragment"
+2:I[50612,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"ShellWrapper"]
+3:I[39756,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"default"]
+4:I[37457,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"default"]
+6:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+a:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"ViewportBoundary"]
+c:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"MetadataBoundary"]
+e:I[68027,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"default",1]
+:HL["/ardfm/_next/static/chunks/08sl599xq1uyq.css","style"]
+:HL["/ardfm/_next/static/chunks/0tahwjcvha7hj.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap","style"]
+0:{"P":null,"c":["","article","details","184307",""],"q":"","i":false,"f":[[["",{"children":[["slug","article/details/184307","oc",null],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/ardfm/_next/static/chunks/08sl599xq1uyq.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/ardfm/_next/static/chunks/0tahwjcvha7hj.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/ardfm/_next/static/chunks/155ql1nmosujs.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","className":"notranslate","children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","href":"/ardfm/favicon.ico","sizes":"any"}],["$","link",null,{"rel":"icon","href":"/ardfm/favicon.svg","type":"image/svg+xml"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap","rel":"stylesheet"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"PayGuard\",\"alternateName\":\"PayGuard.kz\",\"description\":\"Сервис проверки и безопасного сопровождения финансовых операций в Казахстане\",\"url\":\"https://payguard.kz\",\"address\":{\"@type\":\"PostalAddress\",\"addressCountry\":\"KZ\",\"addressLocality\":\"Алматы\",\"streetAddress\":\"ул. Жибек Жолы, 135\",\"postalCode\":\"050000\"},\"contactPoint\":{\"@type\":\"ContactPoint\",\"contactType\":\"customer support\",\"url\":\"https://t.me/payguard_support_bot\",\"availableLanguage\":[\"Russian\",\"Kazakh\",\"English\"]},\"knowsAbout\":[\"Проверка реквизитов\",\"Верификация получателей\",\"Безопасные переводы\",\"Проверка ИИН/БИН\",\"Финансовая безопасность\"]}"}}]]}],["$","body",null,{"children":["$","$L2",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":["$L5",[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true,"nonce":"$undefined"}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],{},null,false,null]},null,false,"$@9"]},null,false,null],["$","$1","h",{"children":[null,["$","$La",null,{"children":"$Lb"}],["$","div",null,{"hidden":true,"children":["$","$Lc",null,{"children":["$","$7",null,{"name":"Next.Metadata","children":"$Ld"}]}]}],null]}],false]],"m":"$undefined","G":["$e",[["$","link","0",{"rel":"stylesheet","href":"/ardfm/_next/static/chunks/08sl599xq1uyq.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],"$Lf"]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"ssBGOqYjLxjqrJE6LvdnV"}
+10:[]
+9:"$W10"
+f:["$","link","1",{"rel":"stylesheet","href":"/ardfm/_next/static/chunks/0tahwjcvha7hj.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+11:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+12:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+13:T2d51,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<div class="article__header">
+<div class="article__announce-text"><font size="3">В Казахстане на сегодня восемь банков с иностранным участием&nbsp;</font></div>
+</div>
+<div class="article__body">
+<div class="article__block" data-type="text">
+<div class="article__text"><font size="3">Мажилис одобрил в первом чтении законодательные поправки по вопросам развития финансового рынка и защиты прав потребителей финансовых услуг.</font></div>
+</div>
+<div class="article__block" data-type="text">
+<div class="article__text"><font size="3">Цель проекта - снижение административных барьеров для инвестиций в банковский сектор. В связи с этим, требования по открытию дочерних иностранных банков и их филиалов подвергнут либерализации. Будет сокращен перечень документов, подлежащих представлению банком-нерезидентом в уполномоченный орган.</font></div>
+</div>
+<div class="article__block" data-type="text">
+<div class="article__text"><font size="3">Кроме того, минимальную сумму совокупных активов иностранного банка планируют снизить с 20 до 10 миллиардов долларов. Решение о повышении порога до 20 миллиардов долларов было принято четыре года назад. Но за эти годы, по словам председателя агентства Республики Казахстан по регулированию и развитию финансового рынка Мадины Абылкасымовой, ни один банк с иностранным участием не открыл филиал в Казахстане.</font></div>
+<div>
+<div class="article__block" data-type="text">
+<div class="article__text"><font size="3">При этом, филиалам иностранных банков разрешат также оказывать услуги по привлечению депозитов физических лиц, выпуску платежных карточек, обменным операциям с иностранной валютой, синдицированному финансированию и другое.</font></div>
+</div>
+<div class="article__block" data-type="text">
+<div class="article__text"><font size="3">Депутат мажилиса Павел Казанцев спросил у Абылкасымовой, не приведут ли новые нормы к тому, что филиалы иностранных банков сконцентрируют свою деятельность на потребительском кредитовании населения, а не бизнеса. На что она ответила:</font></div>
+</div>
+<div class="article__block" data-type="quote">
+<div class="article__quote">
+<div class="article__quote-bg">
+<div class="article__quote-bg-line"><span style="font-size: medium; color: #3b4256;">&ldquo;С приходом иностранных банков мы ожидаем, что повысится конкуренция, предложение кредитных ресурсов и увеличится кредитование прежде всего малого и среднего бизнеса. Это основная задача, которую мы преследуем, привлекая на территорию Казахстана банки с иностранным участием&rdquo;, - ответила Мадина Абылкасымова.</span></div>
+</div>
+<div class="article__quote-info">
+<div class="elem-info">
+<div class="elem-info__share">
+<div class="share m-active" data-id="47866347" data-url="https://ru.sputnik.kz/20241016/trebovaniya-dlya-filialov-inostrannykh-bankov-47866347.html?share-block=47866353" data-title="&ldquo;С приходом иностранных банков мы ожидаем, что повысится конкуренция, предложение кредитных ресурсов и увеличится кредитование прежде всего малого и среднего бизнеса. Это основная задача, которую мы преследуем, привлекая на территорию Казахстана банки с иностранным участием&rdquo;, - ответила Мадина Абылкасымова. "><span style="font-size: medium;">По ее словам, в кредитном портфеле иностранных банков на территории республики порядка 79-80% всех кредитов выдано малому и среднему бизнесу.</span></div>
+<div data-id="47866347" data-url="https://ru.sputnik.kz/20241016/trebovaniya-dlya-filialov-inostrannykh-bankov-47866347.html?share-block=47866353" data-title="&ldquo;С приходом иностранных банков мы ожидаем, что повысится конкуренция, предложение кредитных ресурсов и увеличится кредитование прежде всего малого и среднего бизнеса. Это основная задача, которую мы преследуем, привлекая на территорию Казахстана банки с иностранным участием&rdquo;, - ответила Мадина Абылкасымова. ">&nbsp;</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="article__block" data-type="quote">
+<div class="article__quote">
+<div class="article__quote-bg">
+<div class="article__quote-bg-line"><span style="font-size: medium;">&ldquo;За исключением Home credit банка (Чехия) - бизнес модель данного банка направлена на розничное кредитование&rdquo;, - уточнила спикер.</span></div>
+</div>
+<div class="article__quote-info">
+<div class="elem-info">
+<div class="elem-info__share">
+<div class="share m-active" data-id="47866347" data-url="https://ru.sputnik.kz/20241016/trebovaniya-dlya-filialov-inostrannykh-bankov-47866347.html?share-block=47866355" data-title="&ldquo;За исключением Home credit банка (Чехия) - бизнес модель данного банка направлена на розничное кредитование&rdquo;, - уточнила спикер.  ">&nbsp;</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="article__block" data-type="text">
+<div class="article__text"><font size="3">На сегодня, добавила Абылкасымова, кредитование больших проектов идет напрямую через материнские компании. Это оформляется как внешний долг Казахстана или зарубежный займ.</font></div>
+</div>
+<div class="article__block" data-type="quote">
+<div class="article__quote">
+<div class="article__quote-bg">
+<div class="article__quote-bg-line"><span style="font-size: medium; color: #3b4256;">&ldquo;В связи с этим, Агенство создало условия для того чтобы банки могли кредитовать с баланса тех банков, которые представлены в республике&rdquo;, - сказала Мадина Абылкасымова.</span></div>
+</div>
+<div class="article__quote-info">
+<div class="elem-info">
+<div class="elem-info__share">
+<div class="share m-active" data-id="47866347" data-url="https://ru.sputnik.kz/20241016/trebovaniya-dlya-filialov-inostrannykh-bankov-47866347.html?share-block=47866357" data-title="&ldquo;В связи с этим, Агенство создало условия для того чтобы банки могли кредитовать с баланса тех банков, которые представлены в республике&rdquo;, - сказала мадина Абылкасымова.">&nbsp;</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="article__block" data-type="text">
+<div class="article__text"><font size="3">Ожидается ли дальнейшее снижение процентной ставки по кредитам в связи с приходом банков с иностранным участием и в связи с новыми нормами закона, спросил Казанцев у главы АРРФР РК.</font></div>
+</div>
+<div class="article__block" data-type="text">
+<div class="article__text"><font size="3">Мы рассчитываем на увеличение конкуренции между банками по предложению различных банковских ресурсов, ответила Абылкасымова. При этом, важным вопросом является базовая ставка.</font></div>
+</div>
+<div class="article__block" data-type="quote">
+<div class="article__quote">
+<div class="article__quote-bg">
+<div class="article__quote-bg-line">&nbsp;</div>
+</div>
+<div class="article__quote-text"><font size="3">&ldquo;Если кредиты выдаются в тенге, они будут ориентироваться на базовую ставку Нацбанка. Если кредиты будут выдаваться в другой валюте, то они будут ориентироваться на базовую ставку иностранного государства", - сказала Абылкасымова.</font></div>
+<div class="article__quote-info">
+<div class="elem-info">
+<div class="elem-info__share">
+<div class="share m-active" data-id="47866347" data-url="https://ru.sputnik.kz/20241016/trebovaniya-dlya-filialov-inostrannykh-bankov-47866347.html?share-block=47866360" data-title="&ldquo;Если кредиты выдаются в тенге, они будут ориентироваться на базовую ставку Нацбанка. Если кредиты будут выдаваться в другой валюте, то они будут ориентироваться на базовую ставку иностранного государства&quot;, - сказала Абылкасымова.">&nbsp;</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="article__block" data-type="text">
+<div class="article__text"><font size="3">Таким образом, председатель АРРФР РК ожидает, что определенное снижение ставок будет.</font></div>
+</div>
+<div class="article__block" data-type="text">
+<div class="article__text"><font size="3">На сегодня в Казахстане работает восемь банков с иностранным участием: три банка из Китая, по одному банку из Кореи, ОАЭ, России, Турции,</font> Чехии и США.</div>
+<div>&nbsp;</div>
+<div>Источник: Sputnik Kazakhstan</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>5:["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L11",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Статьи"}]]}],null,["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Казахстан снизит требования для филиалов иностранных банков"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"17 октября 2024 г."}],["$","$L12",null,{"html":"$13"}]]}]
+b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+14:I[27201,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"IconMark"]
+8:null
+d:[["$","title","0",{"children":"PayGuard — Проверка реквизитов и безопасный перевод"}],["$","meta","1",{"name":"description","content":"PayGuard — сервис проверки и безопасного сопровождения финансовых операций в Казахстане. Проверка ИИН, БИН, статуса выплат и верификация получателей."}],["$","link","2",{"rel":"manifest","href":"/ardfm/manifest.json","crossOrigin":"$undefined"}],["$","meta","3",{"name":"keywords","content":"PayGuard,проверка реквизитов,безопасный перевод,верификация получателя,проверка ИИН,проверка БИН,финансовая безопасность Казахстан"}],["$","meta","4",{"property":"og:title","content":"PayGuard — Проверка реквизитов и безопасный перевод"}],["$","meta","5",{"property":"og:description","content":"Сервис проверки и безопасного сопровождения финансовых операций в Казахстане"}],["$","meta","6",{"property":"og:site_name","content":"PayGuard"}],["$","meta","7",{"property":"og:locale","content":"ru_RU"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"PayGuard — Проверка реквизитов и безопасный перевод"}],["$","meta","11",{"name":"twitter:description","content":"Сервис проверки и безопасного сопровождения финансовых операций в Казахстане"}],["$","link","12",{"rel":"icon","href":"/ardfm/favicon.ico"}],["$","link","13",{"rel":"apple-touch-icon","href":"/ardfm/apple-touch-icon.svg"}],["$","$L14","14",{}]]

@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+8:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+9:"$Sreact.suspense"
+4:T1160,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p><i><strong>В список включен 121 субъект, в том числе 56 организаций с признаками финансовой пирамиды и 65 нелицензированных инвестиционных посредников.&nbsp;</strong></i></p>
+<p>Агентством составлен список субъектов, в деятельности которых выявлены признаки финансовой пирамиды и лиц, в деятельности которых имеются признаки предоставления на территории Республики Казахстан финансовых услуг самостоятельно и (или) с привлечением посредников, без наличия соответствующей лицензии или разрешения, и на которых поступали жалобы граждан в Агентство.</p>
+<p>Деятельность субъектов из списка находится вне периметра финансового лицензирования и регулирования, соответственно права клиентов по оказываемым им финансовых услугам, законодательно не защищены. В этой связи, совершение финансовых операций с лицами, указанными в списке Агентства, может нести повышенные риски потери вложенных средств для граждан Республики Казахстан.</p>
+<p>Агентство выявляет участников с признаками незаконной деятельности на финансовом рынке посредством:</p>
+<ul>
+<li>мониторинга информационного пространства в интернете;</li>
+<li>мониторинга социальных сетях посредством блогов, форумов, видеохостингов и мессенджеров;</li>
+<li>обращения физических и юридических лиц (<em>с начала текущего года в Агентство поступило 125 обращений физических и юридических лиц на предмет деятельности сомнительных компаний)</em>;</li>
+<li>в рамках взаимодействия с государственными органами и общественными организациями, представляющими институты гражданского общества.</li>
+</ul>
+<p>Для более эффективной осведомленности, Агентство информирует все субъекты финансового рынка о подозрительных компаниях, а также взаимодействует с правоохранительными и другими уполномоченными органами для проведения дальнейшей проверки и блокировки сайтов таких компаний.</p>
+<p>По каждой компании с признаками незаконной деятельности указаны наименование, адрес сайта. В дальнейшем информация будет регулярно обновляться.</p>
+<p>&nbsp;</p>
+<p>Со списком организаций, имеющих признаки незаконной деятельности можно ознакомиться <a href="https://www.gov.kz/memleket/entities/ardfm/documents/details/318075?lang=ru">здесь</a>.</p>
+<p><strong>Пресс-служба +7 (727) 237 1089, </strong><a href="mailto:press@finreg.kz"><strong>press@finreg.kz</strong></a></p>
+<p><strong>&nbsp;</strong></p>
+<p><strong>По вопросам защиты прав потребителей финансовых услуг обращайтесь в </strong><strong>call</strong><strong>-центр по номеру: +7 (727) 237 1000</strong></p>
+<p><strong>График работы с пн. до пт., с 9.00 до 17.00 часов</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],"$undefined",["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Список организаций, имеющих признаки нелицензированной деятельности"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"7 октября 2021 г."}],null,["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],"$L5","$L6"],"$L7"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+5:["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}]
+6:["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]
+7:["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]
+a:null

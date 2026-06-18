@@ -1,0 +1,22 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Tacd,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Агентством по регулированию и развитию финансового рынка разработан проект Совместного постановления Правления Агентства и Правления Национального Банка <strong>&laquo;Об утверждении Правил совершения банком с универсальной банковской лицензией, исламским банком сделок с цифровыми финансовыми активами&raquo;</strong>.</p>
+<p>Проект разработан в реализацию Закона РК &laquo;О банках и банковской деятельности в Республике Казахстан&raquo;, принятого 16 января 2026 года.</p>
+<p>В соответствии с Законом банку с универсальной лицензией, филиалу банка &ndash; нерезидента Республики Казахстан, исламскому банку, филиалу исламского банка &ndash; нерезидента Республики Казахстан <strong>предоставляется возможность осуществлять инвестиционную деятельность путем приобретения цифровых финансовых активов</strong>.</p>
+<p>Проектом совместного Постановления предусмотрено установление порядка совершения банком с универсальной банковской лицензией и исламским банком сделок с цифровыми финансовыми активами, а также определен перечень цифровых финансовых активов, с которыми такие банки вправе совершать сделки, и требования к указанным цифровым финансовым активам.</p>
+<p>С текстом проекта постановления можно ознакомиться на <a href="https://legalacts.egov.kz/npa/view?id=15750784">интернет-портале &laquo;Открытые НПА&raquo;</a> и <a href="https://www.gov.kz/memleket/entities/ardfm/documents/details/960866?lang=ru">сайте Агентства</a>.</p>
+<p>&nbsp;</p>
+<p align="center"><strong>Управление внешних коммуникаций </strong></p>
+<p align="center"><a href="mailto:press@finreg.kz"><strong>press@finreg.kz</strong></a><strong>.</strong></p>
+<p align="center">&nbsp;</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],["$","img",null,{"src":"/ardfm/uploads/2022/10/21/1dd196b948f53ccb840a99ebefebe5f7_original.1088506.png","alt":"","className":"w-full max-h-96 object-cover rounded-xl mb-6","loading":"lazy"}],["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Об утверждении правил совершения сделок с цифровыми финансовыми активами"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"4 февраля 2026 г."}],"$undefined",["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

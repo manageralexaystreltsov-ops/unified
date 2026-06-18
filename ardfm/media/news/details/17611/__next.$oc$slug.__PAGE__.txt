@@ -1,0 +1,23 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Tdad,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Правлением Агентства по регулированию и развитию финансового рынка принято постановление №13 от 20.03.2026г <strong>&laquo;Об утверждении Правил обмена сведениями о призванных на срочную воинскую службу военнослужащих, а также их увольнении, наличии либо отсутствии банковского займа, микрокредита, предоставлении отсрочки платежа по договору банковского займа, договору о предоставлении микрокредита&raquo; </strong>(далее &ndash; Правила).</p>
+<p>Постановление переутверждает действующие правила в связи со вступлением в силу нового Закона о банках и банковской деятельности.</p>
+<p>Правила определяют порядок обмена сведениями о призванных на срочную воинскую службу военнослужащих между Министерством обороны, банками второго уровня, организациями, осуществляющими отдельные виды банковских операций, МФО, коллекторскими агентствами и кредитными бюро.</p>
+<p>Обмен информацией необходим для обеспечения <strong>своевременного предоставления отсрочки платежей</strong> по банковским займам и микрокредитам, а также отражения в кредитном отчете физического лица сведений о прохождении им срочной воинской службы либо его увольнении.</p>
+<p>Документом также устанавливается обязанность банков и МФО при поступлении заявки от физического лица призывного возраста на получение кредита проводить проверку его статуса в кредитном отчете. В случае наличия сведений о прохождении им срочной воинской службы <strong>кредитор будет обязан отказать в предоставлении займа</strong>.</p>
+<p>Данные нормы направлены на недопущение долговой нагрузки у граждан в период прохождения срочной воинской службы, а также на обеспечение исполнения действующих обязательств с учетом предоставления отсрочки.</p>
+<p>С полным текстом документа можно ознакомиться на <a href="https://www.gov.kz/memleket/entities/ardfm/documents/details/993392?lang=ru">сайте Агентства</a>.</p>
+<p>&nbsp;</p>
+<p><strong>Управление внешних коммуникаций</strong></p>
+<p><a href="mailto:press@finreg.kz"><strong>press@finreg.kz</strong></a></p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],["$","img",null,{"src":"/ardfm/uploads/2026/4/8/5e36f6964dc2e75be264f1f7edb18520_original.3012955.jpg","alt":"","className":"w-full max-h-96 object-cover rounded-xl mb-6","loading":"lazy"}],["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"О переутверждении правил обмена сведениями о военнослужащих срочной службы"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"8 апреля 2026 г."}],"$undefined",["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

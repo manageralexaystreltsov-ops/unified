@@ -1,0 +1,21 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Td00,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Зампред Агентства по регулированию и развитию финансового рынка сегодня на брифинге в СЦК рассказал, что казахстанцы стали чаще открывать депозиты в нацвалюте, передает корреспондент NUR.KZ.</p>
+<p>Журналисты поинтересовались, в какой валюте казахстанцы предпочитают хранить деньги в банках.</p>
+<p>"У нас наблюдается рост депозитной базы не только юрлиц, но и физлиц. И здесь я бы хотел отметить позитивную динамику, которая наблюдается за последние два-три года: мы видим, что люди сейчас начинают больше открывать депозиты в национальной валюте", &ndash; сказал в ответ замглавы АРРФР Олжас Кизатов.</p>
+<p>При этом он напомнил, что еще два-три года назад в основном превалирующую долю депозитов люди открывали в иностранной валюте.</p>
+<p>"Сейчас наблюдается рост вкладов населения в банках, и плюс еще наблюдается рост вкладов именно в национальной валюте. Мы это видим. Когда эта тенденция наблюдается в течение двух-трех лет, это можно говорить о том, что определенное доверие населения к банковской системе возвращается", &ndash; резюмировал Кизатов.</p>
+<p>В июне этого года в Казахстанском фонде гарантирования депозитов (КФГД) рассказали, что казахстанцы все чаще предпочитают депозиты в тенге, а уровень долларизации постепенно снижался. Причинами у этого явления назвали ставку вознаграждения и гарантию сохранения вклада. В КФГД отметили, что у казахстанцев не только сохраняется доверие к банковской системе, но и растет желание передавать свои деньги депозитным организациям. По итогам августа общий объем банковских вкладов казахстанцев, являющихся физическими лицами, превысил 18,1 трлн тенге. Из этой суммы, как рассказали в Национальном банке РК, порядка 12,8 трлн тенге граждане хранят в тенге, на вклады в иностранной валюте приходится лишь около 5,3 трлн тенге.</p>
+<p>&nbsp;</p>
+<p>Источник: Nur.kz</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Статьи"}]]}],null,["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"В какой валюте казахстанцы предпочитают хранить деньги в банках"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"4 декабря 2023 г."}],["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

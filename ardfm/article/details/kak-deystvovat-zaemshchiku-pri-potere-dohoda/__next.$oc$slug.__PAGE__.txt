@@ -1,0 +1,44 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Tf2a,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>В случае ухудшения финансового положения и отсутствия возможности своевременного внесения платежей по кредиту&nbsp;по объективным причинам&nbsp;возможна&nbsp;реструктуризация долга&nbsp;&ndash; это изменение условий кредитного договора для снижения финансовой нагрузки.</p>
+<p><strong>Когда стоит обратиться за реструктуризацией?</strong></p>
+<p>Банк может рассмотреть заявку на реструктуризацию, если у заемщика возникли&nbsp;объективные причины&nbsp;ухудшения финансового положения, такие как:</p>
+<ul>
+<li>снижение доходов или потеря работы;</li>
+<li>серьезное заболевание или инвалидность;</li>
+<li>декретный отпуск;</li>
+<li>призыв на воинскую службу;</li>
+<li>форс-мажорные обстоятельства (пожар, кража имущества и т. д.).</li>
+</ul>
+<p>Чем раньше вы обратитесь в банк, тем выше шансы избежать штрафов, ухудшения кредитной истории и судебного взыскания.</p>
+<p>&nbsp;<strong>Как подать заявление?</strong></p>
+<p>Обратитесь в банк с заявлением о реструктуризации.&nbsp;В заявлении укажите причину финансовых трудностей и приложите подтверждающие документы (справку о доходах, медицинские заключения и др.).</p>
+<p>Банк рассмотрит заявку в течение&nbsp;15 календарных дней&nbsp;и предложит возможные варианты.</p>
+<p><strong>Какие есть способы реструктуризации?</strong></p>
+<p>Банки могут предложить несколько решений:</p>
+<ul>
+<li>Увеличение срока кредита&nbsp;&ndash; уменьшает ежемесячный платеж, но увеличивает переплату.</li>
+<li>Снижение процентной ставки.</li>
+<li>Отсрочка платежей&nbsp;&ndash; временно освобождает от выплат.</li>
+<li>Списание пени и штрафов&nbsp;&ndash; банк может частично списать неустойки.</li>
+</ul>
+<p>&nbsp;<strong>Что делать, если банк отказал?</strong></p>
+<p>Если банк не одобрил реструктуризацию, то можно:</p>
+<ul>
+<li>обратиться к банковскому омбудсману, если кредит получен в банке;</li>
+<li>обратиться к микрофинансовому омбудсману, если микрозайм</li>
+<li>был получен в МФО;</li>
+<li>рассмотреть&nbsp;рефинансирование&nbsp;&ndash; оформление нового кредита для погашения старого на более выгодных условиях.</li>
+</ul>
+<p>Главное &ndash; не игнорировать проблему. Своевременное обращение в кредитору поможет избежать серьезных последствий и сохранить вашу финансовую стабильность.<br /><br />Источник: Ratel.kz<br /><br /><br /></p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Статьи"}]]}],null,["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Как действовать заемщику при потере дохода?"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"5 мая 2026 г."}],["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

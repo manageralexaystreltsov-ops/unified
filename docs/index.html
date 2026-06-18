@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Анти-фрод пособия — Практические руководства</title>
+  <meta name="description" content="Полные практические пособия по защите от мошенничества: схемы, методы, кейсы, скрипты холодных звонков.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0a1628;
+      --card-bg: rgba(255,255,255,0.04);
+      --card-border: rgba(255,255,255,0.08);
+      --text: #e8ecf4;
+      --text-muted: #7a8ba3;
+      --accent: #ff9800;
+      --accent-light: #ffb74d;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+    .back {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 13px;
+      margin-bottom: 32px;
+      transition: color 0.2s;
+    }
+    .back:hover { color: var(--text); }
+    h1 {
+      font-size: clamp(24px, 4vw, 36px);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 15px;
+      margin-bottom: 40px;
+      line-height: 1.5;
+    }
+    .doc-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .doc-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 24px;
+      text-decoration: none;
+      color: var(--text);
+      transition: all 0.3s;
+      display: block;
+    }
+    .doc-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(255,152,0,0.1);
+    }
+    .doc-card h3 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .doc-card p {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin-bottom: 12px;
+    }
+    .doc-meta {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+    .badge {
+      font-size: 11px;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-weight: 500;
+    }
+    .badge--html { background: rgba(0,200,83,0.12); color: #00e676; }
+    .badge--md { background: rgba(77,138,196,0.12); color: #80b0d8; }
+    .size { font-size: 11px; color: var(--text-muted); }
+    footer {
+      text-align: center;
+      padding: 32px;
+      font-size: 12px;
+      color: var(--text-muted);
+      border-top: 1px solid var(--card-border);
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a href="../" class="back">← Вернуться на главную</a>
+    <h1>🛡️ Анти-фрод пособия</h1>
+    <p class="subtitle">Полные практические руководства по защите от мошенничества, схемы обмана, методы противодействия и скрипты работы с клиентами.</p>
+
+    <div class="doc-list">
+
+      <a href="ПОЛНОЕ_ПРАКТИЧЕСКОЕ_ПОСОБИЕ_ПОЛНАЯ_ВЕРСИЯ.html" class="doc-card">
+        <h3>📘 Полное практическое пособие (HTML)</h3>
+        <p>Полная версия пособия в удобном HTML-формате с навигацией и поиском. Охватывает все аспекты анти-фрод работы.</p>
+        <div class="doc-meta">
+          <span class="badge badge--html">HTML</span>
+          <span class="size">~90 КБ</span>
+        </div>
+      </a>
+
+      <a href="ANTI-FRAUD-POLNOE-POSOBIE.md" class="doc-card">
+        <h3>📗 Анти-фрод: полное пособие</h3>
+        <p>Основное пособие по методам мошенничества и способам защиты. Подробный разбор схем и алгоритмов.</p>
+        <div class="doc-meta">
+          <span class="badge badge--md">Markdown</span>
+          <span class="size">~103 КБ</span>
+        </div>
+      </a>
+
+      <a href="ANTI-FRAUD-SYSTEM.md" class="doc-card">
+        <h3>📙 Анти-фрод система</h3>
+        <p>Системный подход к построению анти-фрод защиты: процессы, инструменты, метрики.</p>
+        <div class="doc-meta">
+          <span class="badge badge--md">Markdown</span>
+          <span class="size">~45 КБ</span>
+        </div>
+      </a>
+
+      <a href="SCAM-ANATOMY-DEFENDER.md" class="doc-card">
+        <h3>📕 Анатомия мошенничества</h3>
+        <p>Подробный разбор анатомии скам-схем: как устроены, как распознать, как противодействовать.</p>
+        <div class="doc-meta">
+          <span class="badge badge--md">Markdown</span>
+          <span class="size">~21 КБ</span>
+        </div>
+      </a>
+
+      <a href="ПОЛНОЕ_ПРАКТИЧЕСКОЕ_ПОСОБИЕ.md" class="doc-card">
+        <h3>📓 Практическое пособие — Часть 1</h3>
+        <p>Первая часть практического пособия: основы, методология, первичные инструменты.</p>
+        <div class="doc-meta">
+          <span class="badge badge--md">Markdown</span>
+          <span class="size">~39 КБ</span>
+        </div>
+      </a>
+
+      <a href="ПОЛНОЕ_ПРАКТИЧЕСКОЕ_ПОСОБИЕ_ЧАСТЬ_2.md" class="doc-card">
+        <h3>📓 Практическое пособие — Часть 2</h3>
+        <p>Вторая часть: продвинутые техники, работа с возражениями, скрипты.</p>
+        <div class="doc-meta">
+          <span class="badge badge--md">Markdown</span>
+          <span class="size">~38 КБ</span>
+        </div>
+      </a>
+
+      <a href="ПОЛНОЕ_ПРАКТИЧЕСКОЕ_ПОСОБИЕ_ЧАСТЬ_3.md" class="doc-card">
+        <h3>📓 Практическое пособие — Часть 3</h3>
+        <p>Третья часть: кейсы, анализ, заключение.</p>
+        <div class="doc-meta">
+          <span class="badge badge--md">Markdown</span>
+          <span class="size">~11 КБ</span>
+        </div>
+      </a>
+
+      <a href="ANTI-FRAUD-CHEATSHEET.md" class="doc-card">
+        <h3>📋 Шпаргалка анти-фрод</h3>
+        <p>Краткая шпаргалка: ключевые признаки мошенничества, быстрые проверки, номера телефонов.</p>
+        <div class="doc-meta">
+          <span class="badge badge--md">Markdown</span>
+          <span class="size">~2 КБ</span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 Макаров и партнёры · Анти-фрод пособия</p>
+  </footer>
+</body>
+</html>

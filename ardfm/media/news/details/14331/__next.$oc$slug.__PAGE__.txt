@@ -1,0 +1,24 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+9:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+a:"$Sreact.suspense"
+4:T100c,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p style="margin-top: 0cm; text-align: justify; text-indent: 35.4pt; background: white;"><span style="font-family: 'Arial',sans-serif; color: #1f1f1f;">В соответствии с приказом начальника Управления региональных представителей Агентства по регулированию и развитию финансового рынка (далее &ndash; Агентство) в городе Алматы от 29.09.2025 года №64 приостановлено сроком на 2 месяца действие лицензии на осуществление микрофинансовой деятельности ТОО &laquo;МФО &laquo;Робокэш.кз&raquo;.</span></p>
+<p style="margin-top: 0cm; text-align: justify; text-indent: 35.4pt; background: white;"><span style="font-family: 'Arial',sans-serif; color: #1f1f1f;">Основанием для приостановления действия лицензии в соответствии с подпунктом 5 пункта 1 статьи 16 Закона &laquo;О микрофинансовой деятельности&raquo; явилось невыполнение письменного предписания уполномоченного органа.</span></p>
+<p style="margin-top: 0cm; text-align: justify; text-indent: 35.4pt; background: white;"><span style="font-family: 'Arial',sans-serif; color: #1f1f1f;">В соответствии с требованиями пункта 7 статьи 16 Закона &laquo;О микрофинансовой деятельности&raquo; приостановление действия лицензии на осуществление микрофинансовой деятельности влечет запрет на заключение микрофинансовой организацией новых договоров о предоставлении микрокредита, в том числе на продление срока действия действующих договоров о предоставлении микрокредита и их изменение, предусматривающее увеличение обязательств и ответственности микрофинансовой организации, а также обязательств и ответственности заемщика. </span></p>
+<p style="margin-top: 0cm; text-align: justify; text-indent: 35.4pt; background: white;"><span style="font-family: 'Arial',sans-serif; color: #1f1f1f;">Микрофинансовая организация, действие лицензии на осуществление микрофинансовой деятельности которой приостановлено, обязана выполнить принятые на себя обязательства по ранее заключенным договорам о предоставлении микрокредита.</span></p>
+<p style="margin-top: 0cm; text-align: justify; text-indent: 35.4pt; background: white;"><span style="font-family: 'Arial',sans-serif; color: #1f1f1f;">Клиенты МФО, имеющие неисполненные обязательства по договорам о предоставлении микрокредита, несут ответственность за нарушение исполнения обязательства перед МФО в соответствии с условиями заключенных договоров о предоставлении микрокредита.</span></p>
+<p style="margin-top: 0cm; text-align: justify; background: white;">&nbsp;</p>
+<p style="margin-top: 0cm; text-align: justify; background: white;"><strong><span style="font-family: 'Arial',sans-serif; color: #1f1f1f; background: white;">Контактная информация:&nbsp;+7 (727) 237-1412,&nbsp;вн.: 6316, +7 (727) 237-11-11 вн. 6492</span></strong><b></b></p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],["$","img",null,{"src":"/ardfm/uploads/2024/8/7/0826d58f381b7e642120322b79b53380_original.83553.jpg","alt":"","className":"w-full max-h-96 object-cover rounded-xl mb-6","loading":"lazy"}],["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"О приостановлении действия лицензии ТОО «МФО «Робокэш.кз»"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"29 сентября 2025 г."}],"$undefined",["$","$L3",null,{"html":"$4"}]]}],["$L5","$L6","$L7"],"$L8"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+5:["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}]
+6:["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}]
+7:["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]
+8:["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]
+b:null

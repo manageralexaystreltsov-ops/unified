@@ -1,0 +1,15 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:T819,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p align="justify">28 мая 2021 года Агентством Республики Казахстан по регулированию и развитию финансового рынка (далее - Агентство) утверждено постановление Правления Агентства №&nbsp;65 &laquo;О внесении изменения в постановление Правления Национального Банка Республики Казахстан от 26 июля 2013 года № 203 &laquo;Об установлении перечня документов, подлежащих хранению, и сроков их хранения в едином накопительном пенсионном фонде и добровольном накопительном пенсионном фонде&raquo; (далее &ndash; Постановление), разработанное в целях реализации требования пункта 6 статьи 51 Закона РК от 21 июня 2013 года &laquo;О пенсионном обеспечении в Республике Казахстан&raquo;.</p>
+<p align="justify">Постановлением предусматривается конкретизация форм хранения документов (на бумажных либо на электронных носителях, а также в отдельных случаях на бумажных и идентичных им электронных носителях), изменение сроков хранения отдельных документов с учетом практики ЕНПФ, дополнение в перечень документов, связанных с передачей пенсионных накоплений в доверительное управление управляющим инвестиционным портфелем и иные редакционные правки.</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],"$undefined",["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"О принятии постановления Правлением Агентства"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"8 июня 2021 г."}],null,["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null

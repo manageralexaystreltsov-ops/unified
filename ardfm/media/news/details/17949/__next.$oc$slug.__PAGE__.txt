@@ -1,0 +1,23 @@
+1:"$Sreact.fragment"
+2:I[22016,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],""]
+3:I[13720,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js","/ardfm/_next/static/chunks/01exd.ark_2gu.js","/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js"],"GovHtmlContent"]
+5:I[97367,["/ardfm/_next/static/chunks/155ql1nmosujs.js","/ardfm/_next/static/chunks/0_t29vi~hh.tn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+4:Td3a,<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Агентство по регулированию и развитию финансового рынка напоминает, что в Казахстане действует единая добровольная накопительная программа &laquo;Келешек&raquo; в рамках действующей государственной образовательной накопительной системы (ГОНС).</p>
+<p>Программа предусматривает государственную поддержку накоплений на образование детей. Накопленные средства могут быть направлены на оплату образовательных услуг как в Казахстане, так и за рубежом, включая высшее, техническое и профессиональное образование.</p>
+<p>Объем накоплений по договору страхования участникам программы &laquo;Келешек&raquo; дополняется единовременным стартовым образовательным капиталом со стороны государства детям в возрасте 5 лет. Его размер составляет <strong>120 МРП</strong> для детей-сирот или детей, оставшихся без попечения родителей<strong> и 60 МРП</strong> для остальных детей. Данные средства подлежат инвестированию наравне с личными взносами родителей и ежегодной государственной премией (5% или 7%), формируя дополнительный инвестиционный доход и способствуя увеличению общей суммы накоплений, предназначенных для оплаты образовательных услуг.</p>
+<p>При этом участники программы находятся под страховой защитой: в случае наступления страхового случая, связанного с утратой родителем дохода либо его смертью, страховая организация гарантирует оплату полной стоимости обучения ребенка независимо от фактически сформированной суммы накоплений.</p>
+<p>Обязательным условием участия в программе &laquo;Келешек&raquo; является ежегодное внесение минимального взноса родителями: <strong>не менее 12 МРП</strong> для детей из социально уязвимых категорий и <strong>24 МРП</strong> &ndash; для остальных участников.</p>
+<p>Больше полезных материалов доступно на сайте Fingramota.kz.</p>
+<p>&nbsp;</p>
+<p><strong>Управление внешних коммуникаций</strong></p>
+<p><a href="mailto:press@finreg.kz"><strong>press@finreg.kz</strong></a></p>
+<p>&nbsp;</p>
+</body>
+</html>0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"premium-container py-10","children":[["$","nav",null,{"className":"text-sm text-premium-text-secondary mb-4","children":[["$","$L2",null,{"href":"/","className":"hover:text-green-600","children":"Главная"}],["$","span",null,{"className":"mx-2","children":"/"}],["$","span",null,{"children":"Новости"}]]}],["$","img",null,{"src":"/ardfm/uploads/2026/4/30/3131a17a5a446d9ac8f0de0b4dc1e00f_original.253828.jpeg","alt":"","className":"w-full max-h-96 object-cover rounded-xl mb-6","loading":"lazy"}],["$","h1",null,{"className":"text-3xl font-bold text-premium-navy-800 mb-3","children":"Как накопить на образование детей по программе «Келешек»?"}],["$","time",null,{"className":"text-sm text-premium-text-secondary block mb-4","children":"30 апреля 2026 г."}],"$undefined",["$","$L3",null,{"html":"$4"}]]}],[["$","script","script-0",{"src":"/ardfm/_next/static/chunks/01exd.ark_2gu.js","async":true}],["$","script","script-1",{"src":"/ardfm/_next/static/chunks/0wxc~v~ry3ho7.js","async":true}],["$","script","script-2",{"src":"/ardfm/_next/static/chunks/0ve1uh.vi9.pu.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ssBGOqYjLxjqrJE6LvdnV"}
+7:null
